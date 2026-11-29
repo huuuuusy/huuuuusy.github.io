@@ -1,14 +1,20 @@
 <div class="news-timeline" markdown="1">
 
+**2026.11** One paper ([BioDrone-VLT](#BiodroneVLT)) has been accepted by the [International Conference on Machine Learning and Pattern Recognition](https://www.mlpr.org/) (MLPR, EI Conference).
+
+**2026.11** One survey ([VLT survey](#VLT-CJE)) has been accepted by [Chinese Journal of Engineering](http://cje.ustb.edu.cn/) (《工程科学学报》, EI, CSCD, PKU Core).
+
+**2026.11** I served as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), held on 21 November 2026 in Xiong'an, China. The full program is available in the [publicity post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw) and the [conference handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf), and the [post-conference report](https://mp.weixin.qq.com/s/pKDbxJoocS_UljNfrY5D-g) covers the keynotes, forums, and committee meeting.
+
+**2026.11** I gave an invited talk, *Studying the Human Mind with AI: From Behavioral Analysis to Role Simulation*, in the CLA Invited Academic Talks series at the [College of Liberal Arts, Wenzhou-Kean University](https://cla.wku.edu.cn/en) on 5 November 2026 in Wenzhou, China. Thank you to the CLA faculty for the invitation and the discussions.
+
 **2026.11** One paper ([Star Networks](#StarNetworks)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
 
 **2026.10** One paper ([Hyper-Rationality](#HyperRationality)) has been accepted by the [IEEE Transactions on Network Science and Engineering](https://www.comsoc.org/publications/journals/ieee-transactions-network-science-and-engineering) (TNSE, JCR Q1, IF 7.3).
 
 **2026.10** One paper ([GHASS](#GHASS)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
 
-**2026.09** I am honored to be invited to give a talk, *From Object Tracking to Process Understanding: State Modeling in Dynamic Vision*, at the [International Conference on Image and Graphics (ICIG 2026)](https://icig.csig.org.cn/2026/index.html) (CCF-C Conference) on 4 October 2026 in Singapore, as part of the forum *Visual Intelligence in Transition: From Physical Perception to Psychological Cognition*.
-
-**2026.09** I am honored to be invited to give a talk, *Studying the Human Mind with AI: From Behavioral Analysis to Role Simulation*, in the CLA Invited Academic Talks series at the [College of Liberal Arts, Wenzhou-Kean University](https://cla.wku.edu.cn/en), on 5 November 2026 in Wenzhou, China.
+**2026.10** I gave an invited talk, *From Object Tracking to Process Understanding: State Modeling in Dynamic Vision*, at the [International Conference on Image and Graphics (ICIG 2026)](https://icig.csig.org.cn/2026/index.html) (CCF-C Conference) on 4 October 2026 in Singapore, as part of the forum *Visual Intelligence in Transition: From Physical Perception to Psychological Cognition*.
 
 **2026.09** The [second edition of our *Electronics* Special Issue on Techniques and Applications of Multimodal Data Fusion](https://www.mdpi.com/journal/electronics/special_issues/29DX8J83OK) is now open. Thank you to everyone who supported the [first edition](https://www.mdpi.com/journal/electronics/special_issues/QVWA4F5H4E).
 
@@ -17,8 +23,6 @@
 **2026.09** I am co-hosting a [Virtual Collection on Control and Decision Intelligence for Unmanned Systems](https://www.the-innovation.org/the-innovation-informatics/unmanned-systems) in *The Innovation Informatics*. Submissions are welcome until 30 June 2027.
 
 **2026.09** I am pleased to serve as an Area Chair for the [15th International Conference on Learning Representations (ICLR)](https://iclr.cc/Conferences/2027). I look forward to contributing to the community and supporting a thoughtful peer-review process.
-
-**2026.08** I will serve as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), to be held on 21 November 2026 in Xiong'an, China. The full program is available in the [publicity post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw) and the [conference handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf).
 
 **2026.08** Two papers ([FNC](#FakeNewsCourt) and [ViEBench](#ViEBench)) have been accepted by [EMNLP 2026](https://2026.emnlp.org/) (CCF-B; CAAI-A Conference), including one main-conference paper and one Findings paper.
 
