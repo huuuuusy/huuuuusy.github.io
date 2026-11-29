@@ -22,7 +22,7 @@
 
 **2026.08** Two papers ([FNC](#FakeNewsCourt) and [ViEBench](#ViEBench)) have been accepted by [EMNLP 2026](https://2026.emnlp.org/) (CCF-B; CAAI-A Conference), including one main-conference paper and one Findings paper.
 
-**2026.06** I am honored to have participated in the project *Evaluation, Representation, and Modeling of Semantic Structure Diversity for Generalizable Visual Understanding*, which received the [2025 Beijing Science and Technology Award](https://www.beijing.gov.cn/zhengce/zhengcefagui/202606/t20260618_4705440.html) (Natural Science Award, Second Prize) (2/4).
+**2026.06** I am honored to have participated in the project *[Evaluation, Representation, and Modeling of Semantic Structure Diversity for Generalizable Visual Understanding](https://kw.beijing.gov.cn/ztzl/2025ndbjskxjsjl/2025ndhjxm/2025bjskxjsjzrkxj/2025zredjxm/202611/t20261118_4950416.html)* (《面向泛化视觉理解的语义结构多样性评估、表达与建模方法》), which received the [2025 Beijing Science and Technology Award](https://www.beijing.gov.cn/zhengce/zhengcefagui/202606/t20260618_4705440.html) (Natural Science Award, Second Prize; 2025年度北京市科学技术奖自然科学奖二等奖) (2/4).
 
 **2026.06** One paper ([DASTrack](#DASTrack)) has been accepted by the [2026 European Conference on Computer Vision](https://eccv.ecva.net/Conferences/2026) (ECCV, CCF-B; CAAI-A, CAA-A Conference).
 
