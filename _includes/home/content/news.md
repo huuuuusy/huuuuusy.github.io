@@ -18,7 +18,7 @@
 
 **2026.09** I am pleased to serve as an Area Chair for the [15th International Conference on Learning Representations (ICLR)](https://iclr.cc/Conferences/2027). I look forward to contributing to the community and supporting a thoughtful peer-review process.
 
-**2026.08** I will serve as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html), to be held on 21 November 2026 in Xiong'an, China. Further information will be shared as it becomes available.
+**2026.08** I will serve as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), to be held on 21 November 2026 in Xiong'an, China. The full program is available in the [publicity post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw) and the [conference handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf).
 
 **2026.08** Two papers ([FNC](#FakeNewsCourt) and [ViEBench](#ViEBench)) have been accepted by [EMNLP 2026](https://2026.emnlp.org/) (CCF-B; CAAI-A Conference), including one main-conference paper and one Findings paper.
 
