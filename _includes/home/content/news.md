@@ -1,20 +1,22 @@
 <div class="news-timeline" markdown="1">
 
-**2026.11** One paper ([BioDrone-VLT](#BiodroneVLT)) has been accepted by the [International Conference on Machine Learning and Pattern Recognition](https://www.mlpr.org/) (MLPR, EI Conference).
-
-**2026.11** One survey ([VLT survey](#VLT-CJE)) has been accepted by [Chinese Journal of Engineering](http://cje.ustb.edu.cn/) (《工程科学学报》, EI, CSCD, PKU Core).
-
-**2026.11** I served as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), held on 21 November 2026 in Xiong'an, China. The full program is available in the [publicity post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw) and the [conference handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf), and the [post-conference report](https://mp.weixin.qq.com/s/pKDbxJoocS_UljNfrY5D-g) covers the keynotes, forums, and committee meeting.
+**2026.11** One paper ([Star Networks](#StarNetworks)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
 
 **2026.11** I gave an invited talk, *Studying the Human Mind with AI: From Behavioral Analysis to Role Simulation*, in the CLA Invited Academic Talks series at the [College of Liberal Arts, Wenzhou-Kean University](https://cla.wku.edu.cn/en) on 5 November 2026 in Wenzhou, China. Thank you to the CLA faculty for the invitation and the discussions.
 
-**2026.11** One paper ([Star Networks](#StarNetworks)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
+**2026.11** I served as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), held on 21 November 2026 in Xiong'an, China. The full program is available in the [publicity post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw) and the [conference handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf), and the [post-conference report](https://mp.weixin.qq.com/s/pKDbxJoocS_UljNfrY5D-g) covers the keynotes, forums, and committee meeting.
+
+**2026.11** One survey ([VLT survey](#VLT-CJE)) has been accepted by [Chinese Journal of Engineering](http://cje.ustb.edu.cn/) (《工程科学学报》, EI, CSCD, PKU Core).
+
+**2026.11** One paper ([BioDrone-VLT](#BiodroneVLT)) has been accepted by the [International Conference on Machine Learning and Pattern Recognition](https://www.mlpr.org/) (MLPR, EI Conference).
 
 **2026.10** One paper ([Hyper-Rationality](#HyperRationality)) has been accepted by the [IEEE Transactions on Network Science and Engineering](https://www.comsoc.org/publications/journals/ieee-transactions-network-science-and-engineering) (TNSE, JCR Q1, IF 7.3).
 
 **2026.10** One paper ([GHASS](#GHASS)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
 
 **2026.10** I gave an invited talk, *From Object Tracking to Process Understanding: State Modeling in Dynamic Vision*, at the [International Conference on Image and Graphics (ICIG 2026)](https://icig.csig.org.cn/2026/index.html) (CCF-C Conference) on 4 October 2026 in Singapore, as part of the forum *Visual Intelligence in Transition: From Physical Perception to Psychological Cognition*.
+
+**2026.09** We conducted a Mini-Symposium on Complex Network Systems and Large Language Models at [NODYCON 2026 (The Fifth International Nonlinear Dynamics Conference)](https://nodycon2026.app.earendelplatform.com/) (20–23 September 2026, Sapienza University of Rome, Italy; see the [symposium page](https://nodycon2026.app.earendelplatform.com/custom-pages/CQCCPE4A00000)).
 
 **2026.09** The [second edition of our *Electronics* Special Issue on Techniques and Applications of Multimodal Data Fusion](https://www.mdpi.com/journal/electronics/special_issues/29DX8J83OK) is now open. Thank you to everyone who supported the [first edition](https://www.mdpi.com/journal/electronics/special_issues/QVWA4F5H4E).
 
@@ -30,7 +32,7 @@
 
 **2026.06** One paper ([DASTrack](#DASTrack)) has been accepted by the [2026 European Conference on Computer Vision](https://eccv.ecva.net/Conferences/2026) (ECCV, CCF-B; CAAI-A, CAA-A Conference).
 
-**2026.05** I am glad to have the opportunity to give a talk at the [Chinese Congress on Image and Graphics (CCIG 2026)](https://ccig.csig.org.cn/2026/) in Guangzhou, China. Many thanks to the special session *Intelligent Evolution of Video and Image Security: Perception, Reasoning, and Adversarial Challenges*. I sincerely look forward to exchanging ideas with everyone and hearing your valuable suggestions.
+**2026.05** I gave a talk, *Visual Understanding Reliability in Open Environments: from Robust Perception to Semantic Consistency*, at the [Chinese Congress on Image and Graphics (CCIG 2026)](https://ccig.csig.org.cn/2026/) on 29 May 2026 in Guangzhou, China, in the special session *Intelligent Evolution of Video and Image Security: Perception, Reasoning, and Adversarial Challenges* ([forum post](https://mp.weixin.qq.com/s/HlhbVIXIuAIwHpVa3Vyf1Q)). Many thanks to the session organizers and everyone who joined the discussion.
 
 **2026.05** I received a Reviewer Award from the [43rd International Conference on Machine Learning (ICML 2026)](https://icml.cc/Conferences/2026).
 
@@ -58,8 +60,6 @@
 
 **2025.12** I was invited to share my research experience as a UCAS alum at the Artificial Intelligence Sub-forum of the [University of Chinese Academy of Sciences 2025 Graduate Academic Forum](https://mp.weixin.qq.com/s/Frgc8iEkhvYBO5XM7wGQsw) (13th December, 2025, Beijing).
 
-**2025.12** We will conduct a Mini-Symposium (topic: Complex Network Systems and Large Language Models) on [NODYCON 2026 (The Fifth International Nonlinear Dynamics Conference)](https://nodycon2026.app.earendelplatform.com/), more information will be released soon.
-
 **2025.11** Three papers have been accepted by the [AI for Education Workshop in the 40th Annual AAAI Conference on Artificial Intelligence](https://ai4ed.cc/workshops/aaai2026) (AAAIW, Workshop in CCF-A Conference, **<font color=DarkRed>Oral</font>**).
 
 **2025.11** Two papers ([CausalStep](#CausalStep) and [VerifyBench](#VerifyBench)) have been accepted by the [40th Annual AAAI Conference on Artificial Intelligence](https://aaai.org/conference/aaai/aaai-26/) (AAAI, CCF-A Conference, **<font color=DarkRed>Oral</font>**).
@@ -76,23 +76,19 @@
 
 **2025.06** One paper ([ATCTrack](#ATCTrack)) has been accepted by [International Conference on Computer Vision](https://iccv.thecvf.com/) (ICCV, CCF-A Conference, **<font color=DarkRed>Highlight</font>**).
 
+**2025.06** We presented our work ([SOTVerse](#SOTVerse)) at IJCV2024 during the [VALSE2025](https://valser.org/2025/) poster session (June 2025, Zhuhai, China, see our [Poster](https://huuuuusy.github.io/files/VALSE25Poster-G19.jpg) for more information).
+
 **2025.05** One review paper ([ALP](#CEAI-adaptive)) has been accepted by [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence) (C&E:AI, JCR Q1, IF 23.4).
 
 **2025.05** Our new work [FIOVA](#FIOVA) is now online! We introduce a multi-annotator benchmark for human-aligned video captioning, supporting semantic diversity and cognitive-aware evaluation. Check out the [project page](https://huuuuusy.github.io/fiova/) and [arXiv paper](https://arxiv.org/pdf/2410.15270) for more details.
 
 **2025.05** Our updated work [SOEI](#SOEI) now available! Building upon our previous framework, this version introduces interactive multi-turn simulation to model open-ended educational dialogues with cognitively plausible virtual students. We further validate the framework's effectiveness through behavioral analysis, personality recognition, and teacher-student reflection. Read more in the [arXiv paper](https://arxiv.org/pdf/2410.15701).
 
-**2025.05** We will present our work ([SOTVerse](#SOTVerse)) at IJCV2024 during the [VALSE2025](https://valser.org/2025/) poster session (June 2025, Zhuhai, China).
-
 **2025.05** One paper ([CSTrack](#CSTrack)) has been accepted by [International Conference on Machine Learning](https://icml.cc/) (ICML, CCF-A Conference).
 
 **2025.05** One paper ([DARTer](#DARTer)) has been accepted by [International Conference on Multimedia Retrieval](https://www.icmr-2025.org/) (ICMR, CCF-B Conference).
 
 **2025.05** One paper ([MSAD](#MSAD)) has been accepted by [IET Computer Vision](https://digital-library.theiet.org/journal/iet-cvi) (IET-CVI, CCF-C Journal, JCR Q4, IF 1.4).
-
-**2025.04** We will conduct a tutorial at [28th European Conference on Artificial Intelligence (ECAI)](https://ecai2025.org/) (25th-30th October, 2025, Bologna, Italy).
-
-**2025.03** We will conduct a tutorial at [2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)](https://www.ieeesmc2025.org/) (5th-8th October, 2025, Vienna, Austria).
 
 **2025.02** The book [*Visual Object Tracking: An Evaluation Perspective*](https://link.springer.com/book/9789819645572) is online.
 
