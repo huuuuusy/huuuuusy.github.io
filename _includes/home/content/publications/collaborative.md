@@ -254,6 +254,20 @@ L. Tan, B. Zhu, ***<font color=DarkRed>Shiyu Hu</font>***, A. Mishra, [Darren J.
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">工程科学学报 2026</div><a href='/images/VLT-CJE.webp' title="View the VLT survey figure"><img class="paper-thumb" src='/images/VLT-CJE.webp' alt="Visual-language tracking: the task, the roles of natural-language descriptions (target specification, failure recovery, candidate discrimination), and application scenarios" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span class='anchor' id='VLT-CJE'></span>
+
+**Visual-Language Tracking: From Multimodal Fusion to Language-Conditioned Target Judgment (视觉语言目标跟踪：从多模态融合到语言条件目标判断)**<br>
+[Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), Z. Yang, J. Zhang, ***<font color=DarkRed>Shiyu Hu</font>***, H. Ma, Y. Ma, [X. Zhao](https://www.xinzhaoai.com/)<br>
+[Chinese Journal of Engineering](http://cje.ustb.edu.cn/) (《工程科学学报》, EI, CSCD, PKU Core)<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span><br>
+<span class="paper-keywords">Cross-Modal Alignment · Target Discrimination · Evaluation Protocol</span><br>
+[📃 Paper](http://cje.ustb.edu.cn/cn/article/doi/10.13374/j.issn2095-9389.2026.07.09.002)
+
+</div>
+</div>
+
 <div class='paper-box paper-box--consortium'><div class='paper-box-image'><div><div class="badge">Nature 2026</div><a href='/images/HLE.webp' title="View Figure 1 from the HLE paper"><img class="paper-thumb" src='/images/HLE.webp' alt="Figure 1 from the HLE paper comparing frontier-model accuracy on HLE, GPQA, MATH, and MMLU" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 

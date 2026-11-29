@@ -883,6 +883,71 @@ HyperRationality:
       note    = {Early Access}
     }
 
+VLT-CJE:
+  source: "Accepted manuscript (录用稿) of Chinese Journal of Engineering, online at cje.ustb.edu.cn under 最新录用 (checked 2026-11-29); DOI 10.13374/j.issn2095-9389.2026.07.09.002 assigned but not yet resolving at doi.org or Crossref, so the link points to the journal article page; volume and pages not yet assigned; abstract is the official English abstract from the accepted manuscript (line-break hyphens restored); contributions written from the abstract"
+  abstract: >-
+    Visual-language tracking (VLT) introduces natural-language descriptions into video object
+    tracking, allowing target specification to incorporate category, appearance, action, spatial
+    relations, and contextual semantics in addition to an initial bounding box. Its value lies in
+    using language to provide semantic evidence for target specification, candidate discrimination,
+    and failure recovery under challenging conditions, including similar-object interference,
+    appearance changes, prolonged occlusion, and open-world scenarios. With advances in visual
+    tracking and multimodal learning, VLT has become an important research direction at the
+    intersection of these fields. This review examines how language conditions participate in target
+    judgment and summarizes task definitions, data resources, methodological developments, and
+    evaluation systems. The discussion clarifies how natural language complements the conventional
+    tracking paradigm based on first-frame bounding-box initialization. Visual-only, language-only,
+    and visual+language input protocols are distinguished according to their target specification and
+    initialization requirements. Particular attention is given to the visual+language setting, in
+    which an initial visual reference specifies the target instance and a textual description supplies
+    additional semantic conditions for subsequent tracking. The relationships and boundaries between
+    VLT, conventional single-object tracking, and referring expression comprehension are also
+    examined. Beyond establishing visual-language correspondence, tracking requires maintaining target
+    identity over time and handling changes in visibility, appearance, and scene context.
+    Representative datasets and text-extended benchmarks, including OTB-Lang, LaSOT, TNL2K, MGIT, and
+    DTVLT, are reviewed in terms of construction, language granularity, scene ambiguity, and
+    evaluation objectives. The analysis distinguishes tracking datasets with language annotations from
+    benchmarks that extend existing videos with additional descriptions or evaluation protocols. It
+    also considers whether descriptions provide discriminative information in the current scene. Their
+    usefulness depends on their relevance to competing candidates and changing target states, rather
+    than on description length or semantic complexity alone. Existing methods are organized into three
+    levels according to the principal position at which language operates: representation-level
+    fusion, cross-modal alignment, and decision-level constraint. These levels respectively concern
+    incorporating language into target representations, establishing correspondence between textual
+    semantics and visual regions, and introducing language into candidate selection, state updating,
+    or target recovery. The categories describe functional mechanisms that can coexist within a
+    tracking system, rather than a strict chronology or a ranking of language understanding.
+    Foundation-model enhancement is discussed separately as a cross-cutting technical trend, with
+    vision-language representation models, language-conditioned grounding models, multimodal large
+    language models, and promptable visual models differentiated by their functions and interfaces
+    with trackers. The review then examines conventional localization metrics, diagnostic evaluation
+    of language contributions, and the interpretability and practical relevance of evaluation results.
+    Published findings from VLTVerse and SOIBench illustrate how controlled textual conditions and
+    scene-specific analyses provide information beyond aggregate tracking scores. These studies expand
+    evaluation protocols while continuing to use localization metrics to measure outcomes. Their
+    findings offer evidence about responses to language inputs, but such responses alone do not
+    establish the internal mechanisms responsible for the observed changes. Language sensitivity
+    should therefore be interpreted in relation to the task protocol, description validity, and
+    available visual evidence, rather than treated as a direct measure of semantic understanding.
+    Future research directions include language-sensitive data construction and diagnostic
+    evaluation, coordinated updating of language and target states, and efficient interactive
+    tracking. Connecting methodological design with observable behavior can help clarify when language
+    contributes to target judgment and how that contribution should be evaluated. This review provides
+    an organizing framework for these questions and supports progress from multimodal fusion toward
+    reliable language-conditioned target judgment.
+  contributions:
+    - "Distinguishes visual-only, language-only and visual+language input protocols by how they specify and initialize the target, and draws the boundaries between visual-language tracking, single-object tracking and referring expression comprehension."
+    - "Organizes datasets by language granularity, scene ambiguity and evaluation objective, and methods by where language operates: representation-level fusion, cross-modal alignment and decision-level constraint, with foundation-model enhancement as a cross-cutting trend."
+    - "Argues that aggregate localization scores cannot show how language is used and that performance changes under text perturbation are not a direct measure of semantic understanding, and points to diagnostic evaluation, coordinated language-state updating and interactive tracking as next steps."
+  bibtex: |-
+    @article{wang2026visual,
+      title   = {Visual-Language Tracking: From Multimodal Fusion to Language-Conditioned Target Judgment},
+      author  = {Wang, Yipei and Yang, Zhenhua and Zhang, Jing and Hu, Shiyu and Ma, Hongfei and Ma, Yiping and Zhao, Xin},
+      journal = {Chinese Journal of Engineering},
+      year    = {2026},
+      note    = {Accepted manuscript}
+    }
+
 StarNetworks:
   source: "Accepted to Chaos, Solitons & Fractals on 2026-11-21 (manuscript CHAOS-D-26-10713R1); no DOI, online version or public preprint yet; BibTeX from the CV entry with note To appear; no public abstract yet"
   abstract: ""
