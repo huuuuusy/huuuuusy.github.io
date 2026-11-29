@@ -2,9 +2,9 @@
 
 **2026.11** One paper ([Star Networks](#StarNetworks)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
 
-**2026.11** I gave an invited talk, *Studying the Human Mind with AI: From Behavioral Analysis to Role Simulation*, in the CLA Invited Academic Talks series at the [College of Liberal Arts, Wenzhou-Kean University](https://cla.wku.edu.cn/en) on 5 November 2026 in Wenzhou, China. Thank you to the CLA faculty for the invitation and the discussions.
-
 **2026.11** I served as a Publicity Chair for the [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), held on 21 November 2026 in Xiong'an, China. The full program is available in the [publicity post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw) and the [conference handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf), and the [post-conference report](https://mp.weixin.qq.com/s/pKDbxJoocS_UljNfrY5D-g) covers the keynotes, forums, and committee meeting.
+
+**2026.11** I gave an invited talk, *Studying the Human Mind with AI: From Behavioral Analysis to Role Simulation*, in the CLA Invited Academic Talks series at the [College of Liberal Arts, Wenzhou-Kean University](https://cla.wku.edu.cn/en) on 5 November 2026 in Wenzhou, China. Thank you to the CLA faculty for the invitation and the discussions.
 
 **2026.11** One survey ([VLT survey](#VLT-CJE)) has been accepted by [Chinese Journal of Engineering](http://cje.ustb.edu.cn/) (《工程科学学报》, EI, CSCD, PKU Core).
 
