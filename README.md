@@ -168,7 +168,11 @@ Collaborative papers and preprints use their own independent controls.
 ### Add news or an honor
 
 Add the newest news entry at the top of `news.md` using `YYYY.MM`. The script
-keeps the latest six calendar months visible. Add new honors at the top of
+keeps the latest six calendar months visible. Within one month, entries are
+ordered by importance rather than by date. For a talk or a conference role,
+an "I will" entry may go up when it is announced; once the event has taken
+place, delete that entry and add a past-tense entry under the event month, so
+each event appears only once. Add new honors at the top of
 `honors.md`; the first seven remain visible by default.
 
 ### Change the section order
