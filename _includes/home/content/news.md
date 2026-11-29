@@ -104,11 +104,7 @@
 
 **2024.09** Two papers ([MemVLT](#MemVLT) and [CPDTrack](#CPDTrack)) have been accepted by [Conference on Neural Information Processing Systems](https://neurips.cc/Conferences/2024) (NeurIPS, CCF-A Conference).
 
-**2024.08** One [tutorial proposal](https://accv2024.org/) has been accepted by [Asian Conference on Computer Vision](https://accv2024.org/) (ACCV), the tutorial will be conducted in Dec. 2024 (Hanoi, Vietnam).
-
 **2024.08** Start my work as a Research Fellow in [Nanyang Technological University (NTU)](https://www.ntu.edu.sg/), Singapore.
-
-**2024.07** One [tutorial proposal](https://icpr2024.org/tutorials.html) has been accepted by [International Conference on Pattern Recognition](https://icpr2024.org/) (ICPR), the tutorial will be conducted in Dec. 2024 (Kolkata, India).
 
 **2024.06** One paper ([VS-LLM](#VSLLM)) has been accepted by [Chinese Conference on Pattern Recognition and Computer Vision](https://www.prcv.cn) (PRCV, CCF-C Conference).
 
