@@ -16,7 +16,7 @@
 
 ## Publicity Chair
 
-- [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html), Xiong'an, China, 21 November 2026
+- [2026 CSIG Annual Conference on Video and Image Security](https://www.csig.org.cn/21/202608/59772.html) (2026 CSIG视频图像与安全学术年会), Xiong'an, China, 21 November 2026 ([Publicity Post](https://mp.weixin.qq.com/s/PusVhZhXtLfuIfzeLkAEiw), [Conference Handbook](https://huuuuusy.github.io/files/CSIG2026-Video-Image-Security-Handbook.pdf))
 
 ## TPC Member
 
