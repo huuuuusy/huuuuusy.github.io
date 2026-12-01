@@ -1076,6 +1076,19 @@ HLE:
       doi     = {10.1038/s41586-025-09962-4}
     }
 
+SMEPTrack:
+  source: "Accepted to AAAI 2027 (submission #18316); no proceedings record or public preprint as of 2026-12-01; BibTeX from the CV entry with note To appear; no public abstract yet"
+  abstract: ""
+  contributions: []
+  bibtex: |-
+    @inproceedings{zhang2027smeptrack,
+      title     = {{SMEPTrack}: Structured Motion Embedding Prediction for Reliability-Aware Temporal Modeling in Visual Tracking},
+      author    = {Zhang, Dailing and Feng, Xiaokun and Hu, Shiyu and Wu, Meiqi and Li, Xuchen and Zhang, Jing and Cheong, Kang Hao and Huang, Kaiqi},
+      booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+      year      = {2027},
+      note      = {To appear}
+    }
+
 BiodroneVLT:
   source: "Accepted to MLPR 2026 (Paper ID GP3013; IET Conference Proceedings); no proceedings record or public preprint as of 2026-11-19; BibTeX from the CV entry with note To appear; no public abstract yet"
   abstract: ""

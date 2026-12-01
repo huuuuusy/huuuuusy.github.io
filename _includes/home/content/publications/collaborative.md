@@ -2,6 +2,18 @@
 
 <!-- 合作论文按时间顺序排列 -->
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><a href='/images/SMEPTrack.webp' title="View the complete SMEPTrack figure"><img class="paper-thumb" src='/images/SMEPTrack-thumb.webp' alt="Temporal tracking with implicit memory versus SMEPTrack's structured motion state with coordinate, semantic and reliability supervision" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span class='anchor' id='SMEPTrack'></span>
+
+**SMEPTrack: Structured Motion Embedding Prediction for Reliability-Aware Temporal Modeling in Visual Tracking**<br>
+[D. Zhang](https://scholar.google.com.hk/citations?user=ApH4wOcAAAAJ), [X. Feng](https://scholar.google.com.hk/citations?user=NqXtIPIAAAAJ), ***<font color=DarkRed>Shiyu Hu</font>***, [M. Wu](https://scholar.google.com.hk/citations?user=fGc7NVAAAAAJ), [X. Li](https://github.com/Xuchen-Li), J. Zhang, [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong), [K. Huang](https://people.ucas.ac.cn/~huangkaiqi)<br>
+[Proceedings of the AAAI Conference on Artificial Intelligence](https://aaai.org/conference/aaai/aaai-27/) (CCF-A Conference)<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span><br>
+<span class="paper-keywords">Visual Object Tracking · Temporal Modeling · Structured Motion-State Prediction</span>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='/images/META-PAP.webp' alt="META-PAP framework: grid-based pair generation, meta-network weighting, and bilevel optimization" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
