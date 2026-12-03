@@ -1894,6 +1894,39 @@ STEMVerse:
       url           = {https://arxiv.org/abs/2602.02497}
     }
 
+PI-MOT:
+  source: "arXiv:2611.35479 (v1, submitted 2026-11-26); abstract from arXiv:2611.35479; BibTeX in arXiv export form (checked 2026-12-03)"
+  abstract: >-
+    Tracking-by-query (TBQ) has emerged as an important end-to-end paradigm for multi-object
+    tracking (MOT), unifying object localization and identity association through learnable query
+    interaction. However, conventional affinity-driven interaction leaves task-specific regularities
+    largely implicit, placing a greater burden on data-driven learning and increasing the risk of
+    unreliable association under ambiguous observations. To address this issue, we reformulate query
+    interaction as prior-informed information routing and propose PI-MOT, which encodes tracking
+    regularities as soft, differentiable biases within the interaction process. PI-MOT derives
+    reciprocal support between track and detection queries from spatially modulated affinity and
+    uses this support to regulate both observation aggregation and reliability-aware temporal state
+    updates. Extensive experiments demonstrate strong performance on three challenging benchmarks,
+    with HOTA scores of 70.7 on DanceTrack, 77.0 on SportsMOT, and 62.5 on MOT20. Further analyses
+    on DanceTrack show that PI-MOT achieves a favorable balance between tracking performance and
+    learning efficiency, converging faster while retaining strong performance with substantially
+    less training data. The source code will be made publicly available at
+    https://github.com/FaithFlow/PI-MOT.
+  contributions:
+    - "Reformulates track-detection query interaction as prior-informed information routing, encoding tracking regularities as soft, differentiable biases rather than leaving them implicit in learned affinity."
+    - "Derives reciprocal track-detection support from spatially modulated affinity, and uses it to regulate both observation aggregation and reliability-aware updates of track states and historical memory."
+    - "Reaches 70.7, 77.0 and 62.5 HOTA on DanceTrack, SportsMOT and MOT20, and keeps over 95% of full-data HOTA on DanceTrack with 25% of the training data."
+  bibtex: |-
+    @misc{jia2026pimot,
+      title         = {{PI-MOT}: Prior-Informed Interaction Regularization for Multi-Object Tracking},
+      author        = {Jia, Shukun and Hu, Shiyu and Wang, Yipei and Cheng, Ximeng and Zhao, Xin and Lu, Xiaobo},
+      year          = {2026},
+      eprint        = {2611.35479},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.CV},
+      url           = {https://arxiv.org/abs/2611.35479}
+    }
+
 DTVLT:
   source: "arXiv:2410.02492 (arXiv API record, v2); abstract from arXiv:2410.02492; BibTeX follows arXiv's own export for the latest version (v2, checked 2026-10-21)"
   abstract: >-

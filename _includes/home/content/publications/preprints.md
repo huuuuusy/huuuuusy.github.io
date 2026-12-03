@@ -106,6 +106,20 @@ B. Zhu\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, Y. Ma, Y. Zhang, [KH Cheo
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/PI-MOT.webp' alt="Ambiguous identity association under occlusion: affinity-driven baseline versus PI-MOT's prior-informed query interaction" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span class='anchor' id='PI-MOT'></span>
+
+**PI-MOT: Prior-Informed Interaction Regularization for Multi-Object Tracking**<br>
+S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), X. Cheng, [X. Zhao](https://www.xinzhaoai.com/), [X. Lu](https://automation.seu.edu.cn/lxb/list.htm)<br>
+<span class="paper-keywords">Tracking-by-Query · Query Interaction · Structural Regularization<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span></span><br>
+[📃 Paper](https://arxiv.org/abs/2611.35479)
+[📑 PDF](https://arxiv.org/pdf/2611.35479)
+[💻 Code](https://github.com/FaithFlow/PI-MOT)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/DTVLT.webp' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
