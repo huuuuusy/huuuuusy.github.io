@@ -949,16 +949,39 @@ VLT-CJE:
     }
 
 StarNetworks:
-  source: "Accepted to Chaos, Solitons & Fractals on 2026-11-21 (manuscript CHAOS-D-26-10713R1); no DOI, online version or public preprint yet; BibTeX from the CV entry with note To appear; no public abstract yet"
-  abstract: ""
-  contributions: []
+  source: "DOI 10.1016/j.chaos.2026.119589 (Crossref and the published PDF: vol. 216 (2027), article 119589, available online 2026-12-08); abstract and contributions from the published PDF"
+  abstract: >-
+    Networks of large language model (LLM) agents form finite stochastic interacting systems in
+    which answer changes can propagate errors or facilitate repair. Final accuracy alone cannot
+    distinguish corruption of initially correct agents from repair of initially incorrect ones.
+    Using high-overlap PAWS sentence pairs with different meanings, we study five-agent stars with
+    both correct and shortcut-consistent wrong initial answers. Exchanging states between the hub
+    and a leaf preserves the initial multiset of label-justification pairs. We vary instructions to
+    follow the hub and the information available to agents, decomposing changes in error density
+    into contributions from corruption and repair. In the primary model, under the combined
+    reputation and deference condition, a mean initial error density of 0.404 falls to 0.054 with a
+    correct hub and rises to 0.714 with a wrong hub. The instruction to follow the hub has the
+    largest effect, mainly through additional corruption among initially correct leaves; reputation
+    alone has smaller point estimates. Updating the hub's answer first can bring leaves into
+    agreement with either a repaired or degraded judgment. Across four LLMs used to update answers,
+    the combined condition reduces error with a correct hub relative to no updating. For wrong hubs,
+    it increases error relative to neutral exposure, while updating the hub's answer first reduces
+    error relative to showing its initial state under the same combined condition. Effect
+    magnitudes remain model-dependent. Thus, final accuracy and agreement alone cannot distinguish
+    corruption from repair in the tested networks.
+  contributions:
+    - "A matched design that changes where an existing answer sits in a star network without changing the group's initial composition."
+    - "A gain–loss analysis that separates corruption of initially correct agents from repair of initially incorrect ones in the change of error density."
+    - "Under instructions to follow the hub, the hub's answer reverses the net outcome across four LLMs, while agreement with the hub accompanies both repair and failure."
   bibtex: |-
-    @article{hirashima2026error,
+    @article{hirashima2027error,
       title   = {Error Propagation and Repair in Star Networks of {LLM} Agents},
       author  = {Hirashima, Shunya and Hu, Shiyu and Cheong, Kang Hao},
       journal = {Chaos, Solitons \& Fractals},
-      year    = {2026},
-      note    = {To appear}
+      volume  = {216},
+      pages   = {119589},
+      year    = {2027},
+      doi     = {10.1016/j.chaos.2026.119589}
     }
 
 GHASS:
