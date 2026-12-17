@@ -382,6 +382,18 @@
         .tf-node-label { fill: var(--home-ink-strong); }
         .tf-center-sub { fill: var(--home-ink-soft); font-size: 10px; }
         .tf-kicker { fill: var(--home-blue); }
+
+        /* The state travels the loop; each stop asks it to keep, update or leave open. */
+        .tf-orbit { transform-box: view-box; animation: tf-orbit 9s linear infinite; }
+        .tf-trail { fill: none; stroke: var(--home-blue); stroke-width: 2.6; stroke-linecap: round; opacity: .28; }
+        .tf-state { fill: var(--home-blue); stroke: var(--home-canvas); stroke-width: 2; }
+        .tf-halo { fill: var(--home-blue); opacity: 0; transform-box: fill-box; transform-origin: center; animation: tf-halo 9s ease-out infinite; }
+        .tf-halo--2 { animation-delay: 3s; }
+        .tf-halo--3 { animation-delay: 6s; }
+        .tf-verb { fill: var(--home-ink-muted); animation: tf-verb 9s ease-in-out infinite; }
+        .tf-verb--update { animation-delay: 0s; }
+        .tf-verb--open { animation-delay: 3s; }
+        .tf-verb--keep { animation-delay: 6s; }
     }
 
     .tf-glow-in { stop-color: var(--home-blue); stop-opacity: .08; }
@@ -1219,4 +1231,21 @@
     line-height: 2;
     text-transform: uppercase;
     white-space: nowrap;
+}
+
+@keyframes tf-orbit { to { transform: rotate(360deg); } }
+@keyframes tf-halo {
+    0% { opacity: .45; transform: scale(1); }
+    22% { opacity: 0; transform: scale(3.2); }
+    100% { opacity: 0; transform: scale(3.2); }
+}
+@keyframes tf-verb {
+    0%, 30% { fill: var(--home-blue); }
+    38%, 100% { fill: var(--home-ink-muted); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .trajectory-figure .tf-orbit,
+    .trajectory-figure .tf-halo,
+    .trajectory-figure .tf-verb { animation: none; }
 }
