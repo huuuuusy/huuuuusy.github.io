@@ -14,6 +14,18 @@
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><a href='/images/VideoOPDPP.webp' title="View the complete Video-OPD++ figure"><img class="paper-thumb" src='/images/VideoOPDPP.webp' alt="Video-OPD scores only the sampled timestamp token, while the teacher's support already holds alternative timestamps that would raise temporal IoU" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span class='anchor' id='VideoOPDPP'></span>
+
+**Video-OPD++: Geometry-Calibrated Corrective On-Policy Distillation for Temporal Video Grounding**<br>
+[X. Li](https://github.com/Xuchen-Li), [X. Li](https://github.com/XuzhaoLi), ***<font color=DarkRed>Shiyu Hu</font>***, [X. Feng](https://scholar.google.com.hk/citations?user=NqXtIPIAAAAJ), [J. Zhao](https://scholar.google.com/citations?user=n6zuurcAAAAJ), [K. Huang](https://people.ucas.ac.cn/~huangkaiqi)<br>
+[International Conference on Learning Representations](https://iclr.cc/Conferences/2027) (CCF-A Conference)<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span><br>
+<span class="paper-keywords">Temporal Video Grounding · On-Policy Distillation · Video LLMs</span>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSF 2027</div><a href='/images/StarNetworks.webp' title="View the Star Networks figure"><img class="paper-thumb" src='/images/StarNetworks.webp' alt="Final outcomes hide agent-level answer changes; with the same initial group, a correct hub leads to net repair and a hub with the shortcut-consistent error to net error amplification" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 

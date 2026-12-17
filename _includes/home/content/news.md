@@ -1,5 +1,7 @@
 <div class="news-timeline" markdown="1">
 
+**2026.12** One paper ([Video-OPD++](#VideoOPDPP)) has been accepted by the [15th International Conference on Learning Representations](https://iclr.cc/Conferences/2027) (ICLR, CCF-A Conference).
+
 **2026.12** One paper ([SMEPTrack](#SMEPTrack)) has been accepted by the [41st Annual AAAI Conference on Artificial Intelligence](https://aaai.org/conference/aaai/aaai-27/) (AAAI, CCF-A Conference).
 
 **2026.11** One paper ([Star Networks](#StarNetworks)) has been accepted by [Chaos, Solitons & Fractals](https://www.sciencedirect.com/journal/chaos-solitons-and-fractals) (CSF, JCR Q1, IF 5.7).
