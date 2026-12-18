@@ -571,6 +571,20 @@
     .o-trail { fill: none; stroke: var(--home-blue); stroke-width: 1.8; stroke-linecap: round; }
     .o-human { fill: rgba(24, 28, 98, .05); stroke: var(--home-blue); stroke-width: 1.8; stroke-dasharray: 0 4.2; stroke-linecap: round; }
     .o-ai { fill: rgba(24, 28, 98, .05); stroke: var(--home-blue); stroke-width: 1.1; }
+
+    // 01: a marker walks the conditions; the state holds in the first two and is lost in the third.
+    .o-cursor { fill: var(--home-blue); animation: o-walk 9s ease-in-out infinite; }
+    .o-pulse { transform-box: fill-box; transform-origin: center; }
+    .o-pulse--1 { animation: o-pulse 9s ease-out infinite; }
+    .o-pulse--2 { animation: o-pulse 9s ease-out 3s infinite; }
+    .o-try { animation: o-try 9s ease-in-out infinite; }
+    // 02: the state travels with time and meets the target again where it returns.
+    .o-orbit { transform-box: view-box; transform-origin: 48px 32px; animation: tf-orbit 9s linear infinite; }
+    .o-meet { animation: o-meet 9s ease-in-out infinite; }
+    // 03: people and the model drift; what they share is the overlap.
+    .o-drift { animation: o-drift 7s ease-in-out infinite alternate; }
+    .o-drift--a { animation-name: o-drift-a; }
+    .o-pulse--meet { animation: o-pulse 7s ease-in-out infinite; }
 }
 
 .crossing__question {
@@ -1244,7 +1258,34 @@
     38%, 100% { fill: var(--home-ink-muted); }
 }
 
+@keyframes o-walk {
+    0%, 10% { transform: translateX(0); opacity: 1; }
+    30%, 43% { transform: translateX(28px); }
+    63%, 86% { transform: translateX(56px); opacity: 1; }
+    94% { transform: translateX(56px); opacity: 0; }
+    95% { transform: translateX(0); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+}
+@keyframes o-pulse {
+    0%, 2% { transform: scale(1); }
+    8% { transform: scale(1.6); }
+    20%, 100% { transform: scale(1); }
+}
+@keyframes o-try {
+    0%, 64% { fill: var(--home-canvas); }
+    70%, 76% { fill: var(--home-blue); }
+    86%, 100% { fill: var(--home-canvas); }
+}
+@keyframes o-meet {
+    0%, 20% { fill: var(--home-canvas); }
+    24%, 32% { fill: var(--home-blue); }
+    44%, 100% { fill: var(--home-canvas); }
+}
+@keyframes o-drift { from { transform: translateX(-3px); } to { transform: translateX(2px); } }
+@keyframes o-drift-a { from { transform: translateX(3px); } to { transform: translateX(-2px); } }
+
 @media (prefers-reduced-motion: reduce) {
+    .crossing__icon *,
     .trajectory-figure .tf-orbit,
     .trajectory-figure .tf-halo,
     .trajectory-figure .tf-verb { animation: none; }

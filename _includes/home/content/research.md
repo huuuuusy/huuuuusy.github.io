@@ -32,7 +32,7 @@
   <div class="crossing__card">
     <div class="crossing__head">
       <span class="crossing__index">01</span>
-      <svg class="crossing__icon" viewBox="0 0 96 64" aria-hidden="true"><path class="o-base" d="M6 56 H90"/><path class="o-base" d="M20 53 V59 M48 53 V59 M76 53 V59"/><circle class="o-ring" cx="20" cy="30" r="10"/><circle class="o-dot" cx="20" cy="20" r="2.6"/><circle class="o-ring" cx="48" cy="30" r="10"/><circle class="o-dot" cx="48" cy="20" r="2.6"/><circle class="o-ring o-ring--faint" cx="76" cy="30" r="10"/><circle class="o-dot o-dot--open" cx="76" cy="20" r="2.6"/></svg>
+      <svg class="crossing__icon" viewBox="0 0 96 64" aria-hidden="true"><path class="o-base" d="M6 56 H90"/><path class="o-base" d="M20 53 V59 M48 53 V59 M76 53 V59"/><circle class="o-ring" cx="20" cy="30" r="10"/><circle class="o-dot o-pulse o-pulse--1" cx="20" cy="20" r="2.6"/><circle class="o-ring" cx="48" cy="30" r="10"/><circle class="o-dot o-pulse o-pulse--2" cx="48" cy="20" r="2.6"/><circle class="o-ring o-ring--faint" cx="76" cy="30" r="10"/><circle class="o-dot o-dot--open o-try" cx="76" cy="20" r="2.6"/><circle class="o-cursor" cx="20" cy="56" r="2.4"/></svg>
     </div>
     <p class="crossing__kicker">Open environments</p>
     <h3>Across Conditions</h3>
@@ -46,7 +46,7 @@
   <div class="crossing__card">
     <div class="crossing__head">
       <span class="crossing__index">02</span>
-      <svg class="crossing__icon" viewBox="0 0 96 64" aria-hidden="true"><circle class="o-ring o-ring--faint" cx="48" cy="32" r="22"/><path class="o-trail" opacity=".18" d="M28.95 43.0 A22 22 0 0 1 28.95 21.0"/><path class="o-trail" opacity=".45" d="M28.95 21.0 A22 22 0 0 1 48.0 10.0"/><path class="o-trail" opacity=".85" d="M48.0 10.0 A22 22 0 0 1 66.66 20.34"/><circle class="o-dot" cx="67.05" cy="21.0" r="3"/><circle class="o-dot o-dot--open" cx="60.62" cy="50.02" r="2.6"/></svg>
+      <svg class="crossing__icon" viewBox="0 0 96 64" aria-hidden="true"><circle class="o-ring o-ring--faint" cx="48" cy="32" r="22"/><g class="o-orbit"><path class="o-trail" opacity=".18" d="M28.95 43.0 A22 22 0 0 1 28.95 21.0"/><path class="o-trail" opacity=".45" d="M28.95 21.0 A22 22 0 0 1 48.0 10.0"/><path class="o-trail" opacity=".85" d="M48.0 10.0 A22 22 0 0 1 66.66 20.34"/><circle class="o-dot" cx="67.05" cy="21.0" r="3"/></g><circle class="o-dot o-dot--open o-meet" cx="60.62" cy="50.02" r="2.6"/></svg>
     </div>
     <p class="crossing__kicker">Sustained interaction</p>
     <h3>Over Time</h3>
@@ -60,7 +60,7 @@
   <div class="crossing__card">
     <div class="crossing__head">
       <span class="crossing__index">03</span>
-      <svg class="crossing__icon" viewBox="0 0 96 64" aria-hidden="true"><circle class="o-human" cx="38" cy="32" r="19"/><circle class="o-ai" cx="58" cy="32" r="19"/><circle class="o-dot" cx="48" cy="32" r="3"/></svg>
+      <svg class="crossing__icon" viewBox="0 0 96 64" aria-hidden="true"><circle class="o-human o-drift o-drift--h" cx="38" cy="32" r="19"/><circle class="o-ai o-drift o-drift--a" cx="58" cy="32" r="19"/><circle class="o-dot o-pulse o-pulse--meet" cx="48" cy="32" r="3"/></svg>
     </div>
     <p class="crossing__kicker">Reference, subject, partner</p>
     <h3>Humans and AI</h3>
