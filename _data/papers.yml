@@ -1099,6 +1099,19 @@ HLE:
       doi     = {10.1038/s41586-025-09962-4}
     }
 
+EduEval:
+  source: "Accepted to Pattern Recognition (PR-D-26-01627R5, acceptance email 2026-12-18); not yet online; BibTeX from the CV entry with note To appear; abstract left empty until the published version is public (the arXiv SOEI preprint is an earlier version with a different title)"
+  abstract: ""
+  contributions: []
+  bibtex: |-
+    @article{ma2026edueval,
+      title   = {{EduEval}: An Evaluation Framework for Modeling and Validating Persona-Consistent Virtual Students},
+      author  = {Ma, Yiping and Hu, Shiyu and Li, Xuchen and Zhu, Buyuan and Wang, Yipei and Chen, Yuqing and Liu, Shiqing and Cheong, Kang Hao},
+      journal = {Pattern Recognition},
+      year    = {2026},
+      note    = {To appear}
+    }
+
 VideoOPDPP:
   source: "Accepted to ICLR 2027 (submission #368); no proceedings record or public preprint as of 2026-12-17; BibTeX from the CV entry with note To appear; no public abstract yet"
   abstract: ""

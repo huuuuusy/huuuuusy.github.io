@@ -1,5 +1,7 @@
 <div class="news-timeline" markdown="1">
 
+**2026.12** One paper ([EduEval](#EduEval)) has been accepted by [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) (PR, CCF-B Journal, JCR Q1, IF 9.1).
+
 **2026.12** One paper ([Video-OPD++](#VideoOPDPP)) has been accepted by the [15th International Conference on Learning Representations](https://iclr.cc/Conferences/2027) (ICLR, CCF-A Conference).
 
 **2026.12** One paper ([SMEPTrack](#SMEPTrack)) has been accepted by the [41st Annual AAAI Conference on Artificial Intelligence](https://aaai.org/conference/aaai/aaai-27/) (AAAI, CCF-A Conference).
