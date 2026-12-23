@@ -2054,8 +2054,8 @@ VLT-MI:
       url           = {https://arxiv.org/abs/2409.08887}
     }
 
-VTT-ICLR:
-  source: "OpenReview forum LGbzYw_pnsc (ICLR submission; page blocked by a bot-verification challenge, not checked); BibTeX from the CV bibliography entry hu2023nearing; abstract from the public anonymized submission PDF https://huuuuusy.github.io/files/VTT-ICLR.pdf"
+VTT-DVA:
+  source: "OpenReview forum LGbzYw_pnsc (page blocked by a bot-verification challenge, not checked); BibTeX from the CV bibliography entry hu2023nearing; abstract from the public anonymized submission PDF https://huuuuusy.github.io/files/VTT-DVA.pdf"
   abstract: >-
     Dynamic visual ability (DVA), a fundamental function of the human visual system, has been
     successfully modeled by many computer vision tasks in recent decades. However, the prosperity

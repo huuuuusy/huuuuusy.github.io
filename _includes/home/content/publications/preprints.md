@@ -148,14 +148,14 @@ S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Wang](https://scholar.goo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/VTT-ICLR.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/VTT-DVA.webp' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-<span class='anchor' id='VTT-ICLR'></span>
+<span class='anchor' id='VTT-DVA'></span>
 
 **Nearing or Surpassing: Overall Evaluation of Human-Machine Dynamic Vision Ability**<br>
 ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://www.xinzhaoai.com/), [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), [Y. Shan](https://scholar.google.com/citations?user=_nc83HsAAAAJ), [K. Huang](https://people.ucas.ac.cn/~huangkaiqi) <br>
 <span class="paper-keywords">Human-Machine Comparison · Dynamic Vision · Shared 3E Environment</span><br>
-[📑 PDF](https://huuuuusy.github.io/files/VTT-ICLR.pdf)
+[📑 PDF](https://huuuuusy.github.io/files/VTT-DVA.pdf)
 </div>
 </div>
