@@ -5,7 +5,7 @@
 <h3 id="lead-author-publications">Lead or Corresponding Author</h3>
 <!-- 代表作按照固定顺序排列 -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2023</div><img src='/images/GIT.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2023</div><a href='/images/GIT.webp' title="View the complete GIT figure"><img src='/images/GIT.webp' alt="The 6D principle of data collection in global instance tracking, built on film narrative, with example frames of one bicycle followed across scenes and motions" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='GIT'></span>
@@ -23,7 +23,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV 2024</div><img src='/images/SOTVerse.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV 2024</div><a href='/images/SOTVerse.webp' title="View the complete SOTVerse figure"><img src='/images/SOTVerse.webp' alt="SOTVerse defines a tracking task by its environment, evaluation, and executor, covering short-term, long-term, and global instance tracking" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='SOTVerse'></span>
@@ -40,7 +40,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV 2024</div><img src='/images/BioDrone.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV 2024</div><a href='/images/BioDrone.webp' title="View the complete BioDrone figure"><img src='/images/BioDrone.webp' alt="Structure of the flapping-wing drone used to collect BioDrone, beside four photos of it in flight" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='BioDrone'></span>
@@ -57,7 +57,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2023</div><img src='/images/MGIT.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2023</div><a href='/images/MGIT.webp' title="View the complete MGIT figure"><img src='/images/MGIT.webp' alt="One MGIT video described at three levels: action, activity, and story" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='MGIT'></span>
@@ -76,7 +76,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='/images/ATCTrack.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><a href='/images/ATCTrack.webp' title="View the complete ATCTrack figure"><img src='/images/ATCTrack.webp' alt="ATCTrack architecture: textual and visual target-context guidance modules feed a prediction head, supported by stored visual memory" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='ATCTrack'></span>
@@ -90,7 +90,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><a href='/images/EduEval.webp' title="View the complete EduEval figure"><img class="paper-thumb" src='/images/EduEval.webp' alt="EduEval uses teacher–student interaction as the evaluation setting: persona-conditioned virtual students are checked for authentic single-turn responses and for persona stability across multi-turn lessons" width="100%"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2027</div><a href='/images/EduEval.webp' title="View the complete EduEval figure"><img class="paper-thumb" src='/images/EduEval.webp' alt="EduEval uses teacher–student interaction as the evaluation setting: persona-conditioned virtual students are checked for authentic single-turn responses and for persona stability across multi-turn lessons" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='EduEval'></span>
@@ -102,7 +102,7 @@ Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA 2026</div><img src='/images/MATrack.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICRA 2026</div><a href='/images/MATrack.webp' title="View the complete MATrack figure"><img src='/images/MATrack.webp' alt="MATrack architecture for nighttime UAV tracking: multiscale hierarchy blender, adaptive key token gate, and nighttime template calibrator" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='MATrack'></span>
@@ -116,7 +116,7 @@ Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICMR 2025</div><img src='/images/DARTer.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICMR 2025</div><a href='/images/DARTer.webp' title="View the complete DARTer figure"><img src='/images/DARTer.webp' alt="DARTer architecture: a dark feature blender merges template features, and dynamic feature activators decide which transformer layers to run" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='DARTer'></span>
@@ -130,7 +130,7 @@ Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国图象图形学报 2024</div><img src='/images/Survey23.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国图象图形学报 2024</div><a href='/images/Survey23.webp' title="View the complete figure"><img src='/images/Survey23.webp' alt="Challenging factors in single object tracking, including out of view, shape change, unusual size, low light, partial occlusion, motion blur, fast motion, and shot cuts" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='JIG-survey'></span>
@@ -145,7 +145,7 @@ Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IET-CVI 2025</div><img src='/images/MSAD.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IET-CVI 2025</div><a href='/images/MSAD.webp' title="View the complete figure"><img src='/images/MSAD.webp' alt="MSAD detector for SAR aircraft images: a backbone and neck built from Mamba encoder blocks, followed by a detection head" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='MSAD'></span>

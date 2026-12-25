@@ -804,16 +804,22 @@ ViEBench:
     }
 
 Retina-EMBC:
-  source: "Accepted to EMBC 2026; no proceedings record (IEEE Xplore/Crossref/PubMed) or public preprint found as of 2026-10-21; BibTeX from the CV entry with note To appear; no public abstract yet"
-  abstract: ""
-  contributions: []
+  source: "DOI 10.1109/EMBC60369.2026.11836634 (IEEE Xplore 11836634, added 2026-12-23; Crossref pp. 1667-1673); abstract from IEEE Xplore; contributions from the paper's own list"
+  abstract: >-
+    Retinal optical coherence tomography (OCT) images exhibit highly structured layer boundaries that are essential for disease analysis and clinical diagnosis. Accurate boundary estimation, however, remains challenging due to device variability, imaging noise, and limited availability of annotated data. In this work, we propose a semi-supervised global-local signal modeling framework for retinal layer boundary estimation, supported by a newly curated dataset of 1,176 mouse OCT images with three forms of annotation: mask, binary, and density representations. The global segmentation module predicts boundary signals over the entire image, while a patch-based local refinement module corrects boundary offsets and produces confidence-like scores that are then leveraged for pseudo-label selection, enabling effective semi-supervised learning under annotation-scarce conditions. Experimental results demonstrate that density-based representations consistently outperform mask and binary formulations, and that the refinement module improves both line-level and region-level accuracy. Among the evaluated architectures, UNet achieves the best overall performance, with TransUNet a close second. In label-limited regimes, semi-supervised training substantially improves the performance of FCN and SegNet, particularly in worst-case predictions, while yielding more modest gains for the already well-converged UNet and TransUNet. Overall, the proposed framework offers a robust and scalable solution for structured boundary signal modeling in retinal OCT images.
+  contributions:
+    - "Introduces a global-local framework for retinal boundary modeling that combines full-image segmentation with patch-based refinement."
+    - "Compares mask, binary, and density-based boundary representations for retinal OCT segmentation, with density-based representations performing best."
+    - "Uses the refinement module's confidence-like scores to select pseudo-labels for semi-supervised learning when labels are scarce."
+    - "Curates a dataset of 1,176 mouse retinal OCT images with three forms of annotation."
   bibtex: |-
     @inproceedings{li2026global,
       title     = {Global-Local Semi-Supervised Modeling for Retinal Layer Boundary Estimation in {OCT}},
-      author    = {Li, Kainan and Parikh, Bhav and Yue, Huihui and Hu, Shiyu and Tan, Shu Woon and Low, Wan Yu and Su, Xinyi and Cheong, Kang Hao},
-      booktitle = {Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+      author    = {Li, Kainan and Parikh, Bhav Harshad and Yue, Huihui and Hu, Shiyu and Tan, Queenie Shu Woon and Low, Shermaine Wan Yu and Su, Xinyi and Cheong, Kang Hao},
+      booktitle = {2026 48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+      pages     = {1667--1673},
       year      = {2026},
-      note      = {To appear}
+      doi       = {10.1109/EMBC60369.2026.11836634}
     }
 
 TNSE26:
@@ -1100,15 +1106,28 @@ HLE:
     }
 
 EduEval:
-  source: "Accepted to Pattern Recognition (PR-D-26-01627R5, acceptance email 2026-12-18); not yet online; BibTeX from the CV entry with note To appear; abstract left empty until the published version is public (the arXiv SOEI preprint is an earlier version with a different title)"
+  source: "Accepted to Pattern Recognition (PR-D-26-01627R5, acceptance email 2026-12-18); not yet online; BibTeX from the CV entry with note To appear; 2027 is the expected volume year, check once online; abstract left empty until the published version is public (the arXiv SOEI preprint is an earlier version with a different title)"
   abstract: ""
   contributions: []
   bibtex: |-
-    @article{ma2026edueval,
+    @article{ma2027edueval,
       title   = {{EduEval}: An Evaluation Framework for Modeling and Validating Persona-Consistent Virtual Students},
       author  = {Ma, Yiping and Hu, Shiyu and Li, Xuchen and Zhu, Buyuan and Wang, Yipei and Chen, Yuqing and Liu, Shiqing and Cheong, Kang Hao},
       journal = {Pattern Recognition},
-      year    = {2026},
+      year    = {2027},
+      note    = {To appear}
+    }
+
+PAGE:
+  source: "Accepted to IEEE TNSE (TNSE-2026-04-1259.R1, acceptance letter 2026-12-24); not yet online; BibTeX from the CV entry with note To appear; 2027 is the expected volume year, check once online; abstract left empty until the published version is public"
+  abstract: ""
+  contributions: []
+  bibtex: |-
+    @article{hirashima2027page,
+      title   = {Game-Theoretic Framework for Adaptive Algorithm Discovery via {Parrondo's} Paradox},
+      author  = {Hirashima, Shunya and Zhao, Jie and Hu, Shiyu and Cheong, Kang Hao},
+      journal = {IEEE Transactions on Network Science and Engineering},
+      year    = {2027},
       note    = {To appear}
     }
 
@@ -1310,7 +1329,7 @@ IET-AI4Edu:
     }
 
 IGBA:
-  source: "Journal site (zxws.cbpt.cnki.net): Chinese Mental Health Journal 2025, 39(4): 337-343, no DOI; official byline has 8 authors in the order Huang, Kang, Yan, Hu, Gao, Wang, Tao, Zeng (homepage/CV list 7, omit Zeng Yangruiyu and order Wang, Tao, Gao); English title from the CV (journal page shows only the Chinese title); official English abstract from the journal page (missing spaces after full stops restored)"
+  source: "Journal site (zxws.cbpt.cnki.net): Chinese Mental Health Journal 2025, 39(4): 337-343, no DOI; official byline has 8 authors in the order Huang, Kang, Yan, Hu, Gao, Wang, Tao, Zeng (homepage and CV corrected to match on 2026-12-25); English title from the CV (journal page shows only the Chinese title); official English abstract from the journal page (missing spaces after full stops restored)"
   abstract: >-
     Game-based psychological assessment utilizes game mechanisms and elements to enhance
     participants' motivation and improve measurement accuracy, but similar to traditional methods,

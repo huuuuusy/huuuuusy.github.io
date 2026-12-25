@@ -1,5 +1,7 @@
 <div class="news-timeline" markdown="1">
 
+**2026.12** One paper ([PAGE](#PAGE)) has been accepted by the [IEEE Transactions on Network Science and Engineering](https://www.comsoc.org/publications/journals/ieee-transactions-network-science-and-engineering) (TNSE, JCR Q1, IF 7.3).
+
 **2026.12** One paper ([EduEval](#EduEval)) has been accepted by [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) (PR, CCF-B Journal, JCR Q1, IF 9.1).
 
 **2026.12** One paper ([Video-OPD++](#VideoOPDPP)) has been accepted by the [15th International Conference on Learning Representations](https://iclr.cc/Conferences/2027) (ICLR, CCF-A Conference).
@@ -48,7 +50,7 @@
 
 **2026.04** One paper ([COAL](#COAL)) has been accepted by the [35th International Joint Conference on Artificial Intelligence](https://2026.ijcai.org/) (IJCAI, CCF-B; CAAI-A, CAA-A Conference).
 
-**2026.03** One paper ([TBDQ](#TBDQ)) has been accepted by the [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) (PR, CCF-B Journal, JCR Q1, IF 9.1).
+**2026.03** One paper ([TBDQ](#TBDQ)) has been accepted by [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) (PR, CCF-B Journal, JCR Q1, IF 9.1).
 
 **2026.02** One paper ([EARL](#EARL)) has been accepted by the [2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition](https://cvpr.thecvf.com/Conferences/2026) (CVPR, CCF-A Conference).
 
@@ -70,15 +72,15 @@
 
 **2025.11** Two papers ([CausalStep](#CausalStep) and [VerifyBench](#VerifyBench)) have been accepted by the [40th Annual AAAI Conference on Artificial Intelligence](https://aaai.org/conference/aaai/aaai-26/) (AAAI, CCF-A Conference, **<font color=DarkRed>Oral</font>**).
 
-**2025.10** We have conducted a tutorial at [28th European Conference on Artificial Intelligence (ECAI)](https://ecai2025.org/) (26th October, 2025, Bologna, Italy).
+**2025.10** We conducted a tutorial at the [28th European Conference on Artificial Intelligence (ECAI)](https://ecai2025.org/) (26th October, 2025, Bologna, Italy).
 
-**2025.10** We have conducted a tutorial at [2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)](https://www.ieeesmc2025.org/) (5th October, 2025, Vienna, Austria).
+**2025.10** We conducted a tutorial at the [2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)](https://www.ieeesmc2025.org/) (5th October, 2025, Vienna, Austria).
 
 **2025.08** I gave an invited talk, *Human-Centric Multimodal Visual Intelligence: From Benchmarks to Human-Like Modeling*, at the [Visual Intelligence International Postdoctoral (Doctoral) Academic Frontier Seminar](https://mp.weixin.qq.com/s/dBXVdb6BAalmFctsUCJOwA) (30th August, 2025, online).
 
-**2025.08** We have conducted a tutorial at [34th International Joint Conference on Artificial Intelligence (IJCAI)](https://2025.ijcai.org/) (18th August, 2025, Montreal, Canada).
+**2025.08** We conducted a tutorial at the [34th International Joint Conference on Artificial Intelligence (IJCAI)](https://2025.ijcai.org/) (18th August, 2025, Montreal, Canada).
 
-**2025.07** Obtain [IEEE SMCS](https://www.ieeesmc.org/) TEAM Program Award.
+**2025.07** I received the [IEEE SMCS](https://www.ieeesmc.org/) TEAM Program Award.
 
 **2025.06** One paper ([ATCTrack](#ATCTrack)) has been accepted by [International Conference on Computer Vision](https://iccv.thecvf.com/) (ICCV, CCF-A Conference, **<font color=DarkRed>Highlight</font>**).
 
@@ -88,7 +90,7 @@
 
 **2025.05** Our new work [FIOVA](#FIOVA) is now online! We introduce a multi-annotator benchmark for human-aligned video captioning, supporting semantic diversity and cognitive-aware evaluation. Check out the [project page](https://huuuuusy.github.io/fiova/) and [arXiv paper](https://arxiv.org/pdf/2410.15270) for more details.
 
-**2025.05** Our updated work [SOEI](#SOEI) now available! Building upon our previous framework, this version introduces interactive multi-turn simulation to model open-ended educational dialogues with cognitively plausible virtual students. We further validate the framework's effectiveness through behavioral analysis, personality recognition, and teacher-student reflection. Read more in the [arXiv paper](https://arxiv.org/pdf/2410.15701).
+**2025.05** Our updated work [SOEI](#SOEI) is now available! Building upon our previous framework, this version introduces interactive multi-turn simulation to model open-ended educational dialogues with cognitively plausible virtual students. We further validate the framework's effectiveness through behavioral analysis, personality recognition, and teacher-student reflection. Read more in the [arXiv paper](https://arxiv.org/pdf/2410.15701).
 
 **2025.05** One paper ([CSTrack](#CSTrack)) has been accepted by [International Conference on Machine Learning](https://icml.cc/) (ICML, CCF-A Conference).
 
@@ -100,25 +102,25 @@
 
 **2025.01** One paper ([CTVLT](#ICASSP25)) has been accepted by [IEEE International Conference on Acoustics, Speech, and Signal Processing](https://2025.ieeeicassp.org/) (ICASSP, CCF-B Conference).
 
-**2025.01** A special issue ([Techniques and Applications of Multimodal Data Fusion](https://www.mdpi.com/journal/electronics/special_issues/QVWA4F5H4E)) in [Electronics](https://www.mdpi.com/journal/electronics) has been announced, all papers related to this topic are welcomed for submission!
+**2025.01** A special issue ([Techniques and Applications of Multimodal Data Fusion](https://www.mdpi.com/journal/electronics/special_issues/QVWA4F5H4E)) in [Electronics](https://www.mdpi.com/journal/electronics) has been announced. Submissions on related topics are welcome!
 
-**2024.12** We have conducted a tutorial at [Asian Conference on Computer Vision (ACCV)](https://accv2024.org/) (Dec. 9th 2024, Hanoi, Vietnam).
+**2024.12** We conducted a tutorial at the [Asian Conference on Computer Vision (ACCV)](https://accv2024.org/) (Dec. 9th 2024, Hanoi, Vietnam).
 
-**2024.12** We have prepared a tutorial at [International Conference on Pattern Recognition (ICPR)](https://icpr2024.org/) (Dec. 1st 2024, Kolkata, India).
+**2024.12** We prepared a tutorial for the [International Conference on Pattern Recognition (ICPR)](https://icpr2024.org/) (Dec. 1st 2024, Kolkata, India).
 
-**2024.10** We have conducted a tutorial at [IEEE International Conference on Image Processing (ICIP)](https://2024.ieeeicip.org/) (Oct. 27th 2024, Abu Dhabi, United Arab Emirates).
+**2024.10** We conducted a tutorial at the [IEEE International Conference on Image Processing (ICIP)](https://2024.ieeeicip.org/) (Oct. 27th 2024, Abu Dhabi, United Arab Emirates).
 
 **2024.09** Two papers ([MemVLT](#MemVLT) and [CPDTrack](#CPDTrack)) have been accepted by [Conference on Neural Information Processing Systems](https://neurips.cc/Conferences/2024) (NeurIPS, CCF-A Conference).
 
-**2024.08** Start my work as a Research Fellow in [Nanyang Technological University (NTU)](https://www.ntu.edu.sg/), Singapore.
+**2024.08** I started as a Research Fellow at [Nanyang Technological University (NTU)](https://www.ntu.edu.sg/), Singapore.
 
 **2024.06** One paper ([VS-LLM](#VSLLM)) has been accepted by [Chinese Conference on Pattern Recognition and Computer Vision](https://www.prcv.cn) (PRCV, CCF-C Conference).
 
 **2024.06** One paper ([IGBA](#IGBA)) has been accepted by [Chinese Mental Health Journal](https://zxws.cbpt.cnki.net/portal) (《中国心理卫生杂志》).
 
-**2024.05** Obtain Beijing Outstanding Graduates (北京市优秀毕业生, top 5%).
+**2024.05** I was named a Beijing Outstanding Graduate (北京市优秀毕业生, top 5%).
 
-**2024.05** We have presented our work ([GIT](#GIT)) at TPAMI2023 during the [VALSE2024](http://www.valser.org/2024/#/) poster session (May 2024, Chongqing, China, see our [Poster](https://huuuuusy.github.io/files/VALSE24Poster-364.pdf) for more information).
+**2024.05** We presented our work ([GIT](#GIT)) at TPAMI2023 during the [VALSE2024](http://www.valser.org/2024/#/) poster session (May 2024, Chongqing, China, see our [Poster](https://huuuuusy.github.io/files/VALSE24Poster-364.pdf) for more information).
 
 **2024.04** One paper ([DTLLM-VLT](#DTLLM)) has been accepted by the [3rd Workshop on Vision Datasets Understanding and DataCV Challenge in CVPR 2024](https://sites.google.com/view/vdu-cvpr24/) (CVPRW, Workshop in CCF-A Conference, **<font color=DarkRed>Oral, Best Paper Honorable Mention</font>**).
 
@@ -126,15 +128,15 @@
 
 **2024.01** One [project](#IEPRF23) about human-computer interaction in intelligent education has been funded by the 2023 Intelligent Education PhD Research Fund, supported by the Institute of AI Education Shanghai and East China Normal University.
 
-**2024.01** Got my Ph.D. degree at [Institute of Automation, Chinese Academy of Sciences (CASIA)](https://ia.cas.cn/) and [University of Chinese Academy of Sciences (UCAS)](https://english.ucas.ac.cn/).
+**2024.01** I received my Ph.D. degree from the [Institute of Automation, Chinese Academy of Sciences (CASIA)](https://ia.cas.cn/) and the [University of Chinese Academy of Sciences (UCAS)](https://english.ucas.ac.cn/).
 
 **2023.12** One paper ([Cryo-EM](#ICASSP24)) has been accepted by the [IEEE International Conference on Acoustics, Speech, and Signal Processing](https://2024.ieeeicassp.org/) (ICASSP, CCF-B Conference).
 
 **2023.11** One paper ([SOI2023](#CSAI23)) has been accepted by [International Conference on Computer Science and Artificial Intelligence](http://www.csai.org/) (CSAI, EI Conference, **<font color=DarkRed>Oral</font>**).
 
-**2023.10** Obtain China National Scholarship (国家奖学金, top 1%, only 8 Ph.D. students in main campus of UCAS win this scholarship).
+**2023.10** I received the China National Scholarship (国家奖学金, top 1%; only 8 Ph.D. students on the main campus of UCAS won this scholarship).
 
-**2023.10** Obtain First Prize of Climbing Scholarship (攀登一等奖学金, only 6 students in CASIA win this scholarship).
+**2023.10** I received the First Prize of the Climbing Scholarship (攀登一等奖学金; only 6 students at CASIA won this scholarship).
 
 **2023.10** One paper ([BioDrone](#BioDrone)) has been accepted by [International Journal of Computer Vision](https://www.springer.com/journal/11263) (IJCV, CCF-A Journal, JCR Q1, IF 10.3).
 
@@ -146,7 +148,7 @@
 
 **2023.08** One paper ([HIST](#PRCV23)) has been accepted by [Chinese Conference on Pattern Recognition and Computer Vision](https://www.prcv.cn) (PRCV, CCF-C Conference).
 
-**2022.06** Obtain merit student of [University of Chinese Academy of Sciences](https://english.ucas.ac.cn/).
+**2022.06** I was named a Merit Student of the [University of Chinese Academy of Sciences](https://english.ucas.ac.cn/).
 
 **2022.06** One paper ([INS](#Neu22)) has been accepted by [Neurocomputing](https://www.sciencedirect.com/journal/neurocomputing) (CCF-C Journal, JCR Q1, IF 6.7).
 

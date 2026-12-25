@@ -13,7 +13,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/FIOVA.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/FIOVA.webp' title="View the complete FIOVA figure"><img src='/images/FIOVA.webp' alt="FIOVA in three steps: five people describe each of 3,002 long videos, vision-language models respond, and models are compared with people" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='FIOVA'></span>
@@ -27,7 +27,7 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/SOEI.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/SOEI.webp' title="View the complete SOEI figure"><img src='/images/SOEI.webp' alt="SOEI framework: scenario, object, and evaluation stages, followed by dialogues between pre-service teachers and five virtual students with different personalities" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='SOEI'></span>
@@ -40,7 +40,7 @@ Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/EduVerse.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/EduVerse.webp' title="View the complete EduVerse figure"><img src='/images/EduVerse.webp' alt="EduVerse framework: a user-defined classroom, agent modeling with cognition, interaction, and evolution layers, and three experiments" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='EduVerse'></span>
@@ -53,7 +53,7 @@ Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, B. Zhu, [Y. Wang](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/EduPersona.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/EduPersona.webp' title="View the complete EduPersona figure"><img src='/images/EduPersona.webp' alt="EduPersona in three steps: a classroom dialogue dataset with ten personas, a three-task evaluation framework, and experiments on virtual student agents" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='EduPersona'></span>
@@ -66,7 +66,7 @@ B. Zhu\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, Y. Ma, Y. Zhang, [KH Cheo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/SOI-V2.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/SOI-V2.webp' title="View the complete SOI-V2 figure"><img src='/images/SOI-V2.webp' alt="Similar object interference: a tracker loses a white lamb among similar sheep, and SOIBench mines such frames and adds four levels of language description" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='SOI-V2'></span>
@@ -79,7 +79,7 @@ B. Zhu\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, Y. Ma, Y. Zhang, [KH Cheo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/VLTVerse.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/VLTVerse.webp' title="View the complete VLTVerse figure"><img src='/images/VLTVerse.webp' alt="VLTVerse overview: static and dynamic challenging factors, and one bear video with several kinds of text description" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='VLTVerse'></span>
@@ -106,7 +106,7 @@ B. Zhu\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, Y. Ma, Y. Zhang, [KH Cheo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/PI-MOT.webp' alt="Ambiguous identity association under occlusion: affinity-driven baseline versus PI-MOT's prior-informed query interaction" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/PI-MOT.webp' title="View the complete PI-MOT figure"><img src='/images/PI-MOT.webp' alt="Ambiguous identity association under occlusion: affinity-driven baseline versus PI-MOT's prior-informed query interaction" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='PI-MOT'></span>
@@ -120,7 +120,7 @@ S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Wang](https://scholar.goo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/DTVLT.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/DTVLT.webp' title="View the complete DTVLT figure"><img src='/images/DTVLT.webp' alt="DTVLT text generation: a segmentation model and a language model turn a marked target into concise and detailed descriptions" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='DTVLT'></span>
@@ -134,7 +134,7 @@ S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Wang](https://scholar.goo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/VLT-MI.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/VLT-MI.webp' title="View the complete VLT-MI figure"><img src='/images/VLT-MI.webp' alt="Multi-modal interaction example: a tracker following the wrong bear recovers after the object position and text are updated at frame 701" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='VLT-MI'></span>
@@ -148,7 +148,7 @@ S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Wang](https://scholar.goo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><img src='/images/VTT-DVA.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/VTT-DVA.webp' title="View the complete VTT-DVA figure"><img src='/images/VTT-DVA.webp' alt="Box plots comparing human subjects with 20 trackers on short-term, long-term, and global instance tracking" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='VTT-DVA'></span>

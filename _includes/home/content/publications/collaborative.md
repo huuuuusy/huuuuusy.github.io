@@ -40,7 +40,19 @@ S. Hirashima, ***<font color=DarkRed>Shiyu Hu</font>***, [KH Cheong](https://dr.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='/images/META-PAP.webp' alt="META-PAP framework: grid-based pair generation, meta-network weighting, and bilevel optimization" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNSE 2027</div><a href='/images/PAGE.webp' title="View the complete PAGE figure"><img class="paper-thumb" src='/images/PAGE.webp' alt="PAGE framework: the last game and the recent win-loss history choose between game A, zero-shot synthesis, and game B, random or rational modification and synthesis, and set how the algorithm pool is updated" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span class='anchor' id='PAGE'></span>
+
+**Game-Theoretic Framework for Adaptive Algorithm Discovery via Parrondo's Paradox**<br>
+S. Hirashima, J. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong)<br>
+[IEEE Transactions on Network Science and Engineering](https://www.comsoc.org/publications/journals/ieee-transactions-network-science-and-engineering) (JCR Q1, IF 7.3)<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span><br>
+<span class="paper-keywords">Large Language Models · Combinatorial Optimization · Network Optimization</span>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><a href='/images/META-PAP.webp' title="View the complete META-PAP figure"><img src='/images/META-PAP.webp' alt="META-PAP framework: grid-based pair generation, meta-network weighting, and bilevel optimization" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='META-PAP'></span>
@@ -53,7 +65,7 @@ P. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, J. Zhang, M. Li<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='/images/EARL.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><a href='/images/EARL.webp' title="View the complete EARL figure"><img src='/images/EARL.webp' alt="EARL framework: over several rounds a video model selects key frames, re-samples around them, and is trained with evidence-aware rewards" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='EARL'></span>
@@ -67,7 +79,7 @@ P. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, J. Zhang, M. Li<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='/images/CausalStep.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><a href='/images/CausalStep.webp' title="View the complete CausalStep figure"><img src='/images/CausalStep.webp' alt="CausalStep overview: benchmark construction from causally segmented videos, stepwise causal evaluation, and the evaluated multimodal models" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='CausalStep'></span>
@@ -82,7 +94,7 @@ P. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, J. Zhang, M. Li<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='/images/VerifyBench.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><a href='/images/VerifyBench.webp' title="View the complete VerifyBench figure"><img src='/images/VerifyBench.webp' alt="VerifyBench overview: question collection and review across four subjects, response annotation, experiment settings, and the evaluated verifiers" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='VerifyBench'></span>
@@ -97,7 +109,7 @@ P. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, J. Zhang, M. Li<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='/images/NarrLV.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><a href='/images/NarrLV.webp' title="View the complete NarrLV figure"><img src='/images/NarrLV.webp' alt="NarrLV overview: a prompt suite built from narrative changes, the evaluated video generation models, and a metric checked against human preference" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='NarrLV'></span>
@@ -111,7 +123,7 @@ P. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, J. Zhang, M. Li<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='/images/RGRL.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026</div><a href='/images/RGRL.webp' title="View the complete RGRL figure"><img src='/images/RGRL.webp' alt="RGRL training: rollouts with forced, prohibited, and adaptive tool use are compared to reward calling a tool only when it is needed" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='RGRL'></span>
@@ -125,7 +137,7 @@ P. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, J. Zhang, M. Li<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><img src='/images/TBDQ.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><a href='/images/TBDQ.webp' title="View the complete TBDQ figure"><img src='/images/TBDQ.webp' alt="TBDQ pipeline: a detector supplies detection queries in each frame and an associator links them with track queries over time" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='TBDQ'></span>
@@ -139,7 +151,7 @@ S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Cao](https://faculty.csu.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026</div><img src='/images/COAL.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026</div><a href='/images/COAL.webp' title="View the complete COAL figure"><img src='/images/COAL.webp' alt="COAL mechanism: observations and counterfactual reasoning pull apart similar targets that differ in color or position" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='COAL'></span>
@@ -168,7 +180,7 @@ S. Jia, ***<font color=DarkRed>Shiyu Hu</font>***, [Y. Wang](https://scholar.goo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2026</div><img src='/images/DAAWBench.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2026</div><a href='/images/DAAWBench.webp' title="View the complete DAAWBench figure"><img src='/images/DAAWBench.webp' alt="DAAWBench overview: paired color and depth frames of a Chinese character written in the air, the recording conditions, and a comparison with earlier datasets" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='DAAWBench'></span>
@@ -197,7 +209,7 @@ M. Peng, H. Gu, Y. Ma, ***<font color=DarkRed>Shiyu Hu</font>***, X. Huang<br>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNSE 2026</div><img src='/images/HyperRationality.webp' alt="Roadmap from the hyper-rationality trap of LLM agents to resilient behavioral heterogeneity" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNSE 2026</div><a href='/images/HyperRationality.webp' title="View the complete figure"><img src='/images/HyperRationality.webp' alt="Roadmap from the hyper-rationality trap of LLM agents to resilient behavioral heterogeneity" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='HyperRationality'></span>
@@ -210,7 +222,7 @@ S. Hirashima, ***<font color=DarkRed>Shiyu Hu</font>***, [KH Cheong](https://dr.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNSE 2026</div><img src='/images/TNSE26.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNSE 2026</div><a href='/images/TNSE26.webp' title="View the complete figure"><img src='/images/TNSE26.webp' alt="Three stages of multimodal video intelligence, from perception to semantic understanding to cognitive reasoning, each paired with its network and system setting" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='TNSE26'></span>
@@ -225,7 +237,7 @@ S. Hirashima, ***<font color=DarkRed>Shiyu Hu</font>***, [KH Cheong](https://dr.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSF 2026</div><img src='/images/GHASS.webp' alt="From Observation to Simulation to Generation: human social systems, artificial social systems, and generative human-AI social systems" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSF 2026</div><a href='/images/GHASS.webp' title="View the complete figure"><img src='/images/GHASS.webp' alt="From Observation to Simulation to Generation: human social systems, artificial social systems, and generative human-AI social systems" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='GHASS'></span>
@@ -252,20 +264,21 @@ Y. Ma\*, M. Peng\*, ***<font color=DarkRed>Shiyu Hu</font>***, B. Zhu, [Y. Wang]
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMBC 2026</div><img src='/images/Retina-EMBC.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMBC 2026</div><a href='/images/Retina-EMBC.webp' title="View the complete figure"><img src='/images/Retina-EMBC.webp' alt="A mouse retinal OCT image with layer boundaries marked, beside a diagram naming the eleven regions from upper to bottom background" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='Retina-EMBC'></span>
 
 **Global-Local Semi-Supervised Modeling for Retinal Layer Boundary Estimation in OCT**<br>
-K. Li, [B. Parikh](https://scholar.google.com/citations?user=Y8dDRnYAAAAJ&hl=en), H. Yue, ***<font color=DarkRed>Shiyu Hu</font>***, S. W. Tan, [W. Y. Low](https://scholar.google.com/citations?user=XK5N6moAAAAJ&hl=en), [X. Su](https://www.a-star.edu.sg/imcb/people/su-xinyi), [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong) <br>
+K. Li, [B. H. Parikh](https://scholar.google.com/citations?user=Y8dDRnYAAAAJ&hl=en), H. Yue, ***<font color=DarkRed>Shiyu Hu</font>***, Q. S. W. Tan, [S. W. Y. Low](https://scholar.google.com/citations?user=XK5N6moAAAAJ&hl=en), [X. Su](https://www.a-star.edu.sg/imcb/people/su-xinyi), [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong) <br>
 [Annual International Conference of the IEEE Engineering in Medicine and Biology Society](https://embc.embs.org/2026/) (CAAI-B Conference)<br>
 <span class="paper-keywords">Medical Imaging · Retinal Boundary Estimation · Semi-Supervised Structure Learning</span><br>
+[📃 Paper](https://ieeexplore.ieee.org/document/11836634)
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mathematics 2026</div><img src='/images/Mathematics-CalcTutor.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mathematics 2026</div><a href='/images/Mathematics-CalcTutor.webp' title="View the complete figure"><img src='/images/Mathematics-CalcTutor.webp' alt="Eight CalcTutor app screens, including login, lecture video, quiz questions, feedback on a handwritten answer, and learner progress" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='Mathematics-CalcTutor'></span>
@@ -322,7 +335,7 @@ P. Xu, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAA
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='/images/CSTrack.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><a href='/images/CSTrack.webp' title="View the complete CSTrack figure"><img src='/images/CSTrack.webp' alt="CSTrack architecture: a spatial compact module merges RGB and auxiliary-modality features, and a temporal compact module keeps target cues over time" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='CSTrack'></span>
@@ -336,7 +349,7 @@ P. Xu, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAA
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><img src='/images/ICASSP25.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><a href='/images/ICASSP25.webp' title="View the complete figure"><img src='/images/ICASSP25.webp' alt="CTVLT example: the cue The person in orange and heatmaps showing how the text is mapped onto the target in the image" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='ICASSP25'></span>
@@ -350,7 +363,7 @@ P. Xu, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAA
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">C&E:AI 2025</div><img src='/images/CEAI-adaptive.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">C&E:AI 2025</div><a href='/images/CEAI-adaptive.webp' title="View the complete figure"><img src='/images/CEAI-adaptive.webp' alt="How an adaptive learning platform links learner and educator through learner, adaptation, and domain models" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='CEAI-adaptive'></span>
@@ -365,7 +378,7 @@ L. Tan, ***<font color=DarkRed>Shiyu Hu</font>***, [Darren J. Yeo](https://dr.nt
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mathematics 2025</div><img src='/images/Mathematics-AGS.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Mathematics 2025</div><a href='/images/Mathematics-AGS.webp' title="View the complete figure"><img src='/images/Mathematics-AGS.webp' alt="Two examples of automated feedback on written science explanations, each with a score bar and a follow-up question" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='Mathematics-AGS'></span>
@@ -380,7 +393,7 @@ L. Tan, ***<font color=DarkRed>Shiyu Hu</font>***, [Darren J. Yeo](https://dr.nt
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Innovation and Emerging Technologies 2025</div><img src='/images/IET-AI4Edu.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Innovation and Emerging Technologies 2025</div><a href='/images/IET-AI4Edu.webp' title="View the complete figure"><img src='/images/IET-AI4Edu.webp' alt="Five dimensions of trustworthy AI in education: privacy, safety, fairness, explainability, and accountability" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='IET-AI4Edu'></span>
@@ -395,20 +408,20 @@ Y. Ma, X. Li, ***<font color=DarkRed>Shiyu Hu</font>***, [S. Liu](https://facult
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国心理卫生杂志 2025</div><img src='/images/IGBA.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国心理卫生杂志 2025</div><a href='/images/IGBA.webp' title="View the complete figure"><img src='/images/IGBA.webp' alt="Timeline from questionnaire-based psychological assessment to game-based assessment and then to intelligent game-based assessment" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='IGBA'></span>
 
 **A Review of Intelligent Psychological Assessment Based on Interactive Environment (基于交互环境的智能化心理测评)**<br>
-[K. Huang](https://people.ucas.ac.cn/~huangkaiqi), Y. Kang, C. Yan, ***<font color=DarkRed>Shiyu Hu</font>***, [L. Wang](https://people.ucas.ac.cn/~wanglg), [T. Tao](https://people.ucas.ac.cn/~0072960), [W. Gao](https://people.ucas.ac.cn/~0000893) <br>
+[K. Huang](https://people.ucas.ac.cn/~huangkaiqi), Y. Kang, C. Yan, ***<font color=DarkRed>Shiyu Hu</font>***, [W. Gao](https://people.ucas.ac.cn/~0000893), [L. Wang](https://people.ucas.ac.cn/~wanglg), [T. Tao](https://people.ucas.ac.cn/~0072960), Y. Zeng <br>
 [Chinese Mental Health Journal](https://zxws.cbpt.cnki.net/portal) (《中国心理卫生杂志》, CSCD Core, PKU Core)<br>
 <span class="paper-keywords">Game-Based Psychological Assessment · Interactive Environments · Validity and Ethics</span><br>
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='/images/CPDTrack.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><a href='/images/CPDTrack.webp' title="View the complete CPDTrack figure"><img src='/images/CPDTrack.webp' alt="CPDTrack design: the encoding, selection, and decoding stages of human vision mapped to a tracker with central and peripheral views" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='CPDTrack'></span>
@@ -422,7 +435,7 @@ Y. Ma, X. Li, ***<font color=DarkRed>Shiyu Hu</font>***, [S. Liu](https://facult
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><img src='/images/MemVLT.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024</div><a href='/images/MemVLT.webp' title="View the complete MemVLT figure"><img src='/images/MemVLT.webp' alt="MemVLT architecture: short-term and long-term memory interact to produce adaptive visual and textual prompts for tracking" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='MemVLT'></span>
@@ -437,7 +450,7 @@ Y. Ma, X. Li, ***<font color=DarkRed>Shiyu Hu</font>***, [S. Liu](https://facult
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2024</div><img src='/images/ICASSP24.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2024</div><a href='/images/ICASSP24.webp' title="View the complete figure"><img src='/images/ICASSP24.webp' alt="Cryo-EM denoising: a noisy micrograph image and two three-dimensional particle reconstructions" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='ICASSP24'></span>
@@ -452,7 +465,7 @@ J. Zhang, T. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2024</div><img src='/images/AWCV.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2024</div><a href='/images/AWCV.webp' title="View the complete AWCV figure"><img src='/images/AWCV.webp' alt="AWCV-100K overview: English words compared with Chinese characters, parts, and strokes, and video frames matched to the strokes of an air-written character" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='AWCV'></span>
@@ -467,7 +480,7 @@ J. Zhang, T. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PRCV 2024</div><img src='/images/VSLLM.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PRCV 2024</div><a href='/images/VSLLM.webp' title="View the complete figure"><img src='/images/VSLLM.webp' alt="VS-LLM workflow: a client completes a drawing test, which is then assessed by a psychologist and by an LLM-assisted system" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='VSLLM'></span>
@@ -482,7 +495,7 @@ J. Zhang, T. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PRCV 2023</div><img src='/images/PRCV23.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PRCV 2023</div><a href='/images/PRCV23.webp' title="View the complete figure"><img src='/images/PRCV23.webp' alt="Sandplay analysis: a client builds a sand scene, and its basic and high-level semantics are used to recognize the sandplay theme" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='PRCV23'></span>
@@ -499,7 +512,7 @@ J. Zhang, T. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSAI 2023</div><img src='/images/CSAI23.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CSAI 2023</div><a href='/images/CSAI23.webp' title="View the complete figure"><img src='/images/CSAI23.webp' alt="Similar-object interference check: several trackers vote on whether a frame contains more than one target candidate" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='CSAI23'></span>
@@ -515,7 +528,7 @@ J. Zhang, T. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neurocomputing 2022</div><img src='/images/Neu22.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neurocomputing 2022</div><a href='/images/Neu22.webp' title="View the complete figure"><img src='/images/Neu22.webp' alt="Cycle self-training for instance search: a localizer and a ranker update each other with pseudo labels from unlabeled scene images" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='Neu22'></span>
@@ -531,7 +544,7 @@ J. Zhang, T. Zhao, ***<font color=DarkRed>Shiyu Hu</font>***, [X. Zhao](https://
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">图学学报 2021</div><img src='/images/VTT.webp' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">图学学报 2021</div><a href='/images/VTT.webp' title="View the complete figure"><img src='/images/VTT.webp' alt="Development of computer vision evaluation, from simple, open, and competition benchmarks to Turing-style tests and the proposed visual Turing test" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <span class='anchor' id='VTT'></span>
