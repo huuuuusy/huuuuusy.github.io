@@ -71,9 +71,9 @@ B. Zhu\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, Y. Ma, Y. Zhang, [KH Cheo
 
 <span class='anchor' id='SOI-V2'></span>
 
-**SOI is the Root of All Evil: Quantifying and Breaking Similar Object Interference in Single Object Tracking**<br>
-[Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ)\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, S. Jia, P. Xu, H. Ma, Y. Ma, J. Zhang, [X. Lu](https://automation.seu.edu.cn/lxb/list.htm), [X. Zhao](https://www.xinzhaoai.com/) (*Equal Contributions) <br>
-<span class="paper-keywords">Similar-Object Interference · Quantified Failure Analysis · VLM-Guided Correction<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span></span><br>
+**Benchmarking Fine-Grained Discriminative Text Guidance for Tracking under Similar-Object Interference**<br>
+[Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ)\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, H. Ma, Y. Ma, J. Han, H. Ling, [X. Zhao](https://www.xinzhaoai.com/), X. Yin (*Equal Contributions) <br>
+<span class="paper-keywords">Similar-Object Interference · Quantified Failure Analysis · MLLM-Guided Correction<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span></span><br>
 [📃 Paper](https://www.arxiv.org/abs/2508.09524)
 [📑 PDF](https://www.arxiv.org/pdf/2508.09524)
 </div>

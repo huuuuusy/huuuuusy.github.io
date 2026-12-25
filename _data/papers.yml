@@ -1856,36 +1856,36 @@ EduPersona:
     }
 
 SOI-V2:
-  source: "arXiv:2508.09524 (arXiv API record, v2); abstract from arXiv:2508.09524; BibTeX follows arXiv's own export for the latest version (v2, checked 2026-10-21)"
+  source: "arXiv:2508.09524 (v3, 2026-12-18; new title and author list); abstract from arXiv:2508.09524; BibTeX follows arXiv's own export for the latest version (v3, checked 2026-12-25)"
   abstract: >-
-    In this paper, we present the first systematic investigation and quantification of Similar
-    Object Interference (SOI), a long-overlooked yet critical bottleneck in Single Object Tracking
-    (SOT). Through controlled Online Interference Masking (OIM) experiments, we quantitatively
-    demonstrate that eliminating interference sources leads to substantial performance improvements
-    (AUC gains up to 4.35) across all SOTA trackers, directly validating SOI as a primary constraint
-    for robust tracking and highlighting the feasibility of external cognitive guidance. Building
-    upon these insights, we adopt natural language as a practical form of external guidance, and
-    construct SOIBench-the first semantic cognitive guidance benchmark specifically targeting SOI
-    challenges. It automatically mines SOI frames through multi-tracker collective judgment and
-    introduces a multi-level annotation protocol to generate precise semantic guidance texts.
-    Systematic evaluation on SOIBench reveals a striking finding: existing vision-language tracking
-    (VLT) methods fail to effectively exploit semantic cognitive guidance, achieving only marginal
-    improvements or even performance degradation (AUC changes of -0.26 to +0.71). In contrast, we
-    propose a novel paradigm employing large-scale vision-language models (VLM) as external
-    cognitive engines that can be seamlessly integrated into arbitrary RGB trackers. This approach
-    demonstrates substantial improvements under semantic cognitive guidance (AUC gains up to 0.93),
-    representing a significant advancement over existing VLT methods. We hope SOIBench will serve as
-    a standardized evaluation platform to advance semantic cognitive tracking research and
-    contribute new insights to the tracking research community.
+    Following a target among look-alike objects is a problem of identity, not only of appearance.
+    When nearby distractors match the target template equally strongly, appearance and temporal cues
+    fail to decide which instance to follow, making similar-object interference (SOI) a core
+    bottleneck in single object tracking. An Online Interference Masking (OIM) diagnostic shows that
+    masking competing regions improves all 18 tested RGB and vision-language tracking (VLT)
+    configurations. Because such masks require ground truth and lose their effect once removed, we
+    turn to natural language as practical guidance and build SOIBench, providing four-level
+    descriptions on 13,964 tracker-mined interference frames across 253 sequences, whose final level
+    distinguishes the target from current competitors. On SOIBench, existing VLT methods barely use
+    these cues: SOI descriptions improve AUC over sequence-level text in only 7 of 14 configurations
+    and degrade the other 7. We further propose MLLM-SR (MLLM-driven State Rectification), a plug-in
+    baseline where a multimodal large language model (MLLM) converts the description into a box
+    written back into an unmodified RGB tracker. MLLM-SR improves all evaluated configurations, most
+    on interference frames; removing the discriminative level cuts its mean AUC gain from +0.86 to
+    +0.33, and MLLM-SR retains half of its interference-frame gain with keyframe-only text. In
+    standalone localization, however, even top MLLMs trail humans, most sharply on ordinal spatial
+    cues, highlighting relational grounding as the remaining bottleneck. Overall, language helps
+    trackers resist SOI when bound to one instance and written into their state, rather than through
+    the implicit feature fusion of current VLT methods.
   contributions:
-    - "Quantifies Similar Object Interference (SOI) in single object tracking through Online Interference Masking experiments, showing AUC gains of up to 4.35 for SOTA trackers when interference is removed."
-    - "Builds SOIBench, a semantic cognitive guidance benchmark that mines SOI frames by multi-tracker collective judgment and annotates guidance texts with a multi-level protocol."
-    - "Proposes using large vision-language models as external cognitive engines for any RGB tracker, gaining up to 0.93 AUC where existing VLT methods change by only -0.26 to +0.71."
+    - "Shows through Online Interference Masking that masking competing regions improves all 18 tested RGB and vision-language tracking configurations, making similar-object interference (SOI) a measurable bottleneck."
+    - "Builds SOIBench, with four-level descriptions on 13,964 tracker-mined interference frames across 253 sequences; the final level separates the target from its current competitors."
+    - "Proposes MLLM-SR, a plug-in baseline that turns the description into a box written back into an unmodified RGB tracker; it improves all evaluated configurations, while SOI text helps existing vision-language trackers in only 7 of 14."
   bibtex: |-
-    @misc{wang2025soi,
-      title         = {{SOI} is the Root of All Evil: Quantifying and Breaking Similar Object Interference in Single Object Tracking},
-      author        = {Wang, Yipei and Hu, Shiyu and Jia, Shukun and Xu, Panxi and Ma, Hongfei and Ma, Yiping and Zhang, Jing and Lu, Xiaobo and Zhao, Xin},
-      year          = {2025},
+    @misc{wang2026soibench,
+      title         = {Benchmarking Fine-Grained Discriminative Text Guidance for Tracking under Similar-Object Interference},
+      author        = {Wang, Yipei and Hu, Shiyu and Ma, Hongfei and Ma, Yiping and Han, Jungong and Ling, Haibin and Zhao, Xin and Yin, Xu-Cheng},
+      year          = {2026},
       eprint        = {2508.09524},
       archivePrefix = {arXiv},
       primaryClass  = {cs.CV},
