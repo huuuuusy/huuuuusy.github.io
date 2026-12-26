@@ -157,7 +157,7 @@
   var LINE_KEYS = ["conditions", "time", "humans"];
   var ANCHOR_ALIASES = {
     "ECCV26-Temporal": "DASTrack",
-    "SOEI-AAAIW": "SOEI",
+    "SOEI-AAAIW": "EduEval",
     "EduVerse-AAAIW": "EduVerse",
     "EduPersona-AAAIW": "EduPersona"
   };

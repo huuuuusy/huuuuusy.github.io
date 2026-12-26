@@ -93,12 +93,14 @@
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2027</div><a href='/images/EduEval.webp' title="View the complete EduEval figure"><img class="paper-thumb" src='/images/EduEval.webp' alt="EduEval uses teacher–student interaction as the evaluation setting: persona-conditioned virtual students are checked for authentic single-turn responses and for persona stability across multi-turn lessons" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-<span class='anchor' id='EduEval'></span>
+<span class='anchor' id='EduEval'></span><span class='anchor' id='SOEI'></span>
 
 **EduEval: An Evaluation Framework for Modeling and Validating Persona-Consistent Virtual Students**<br>
 Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com/Xuchen-Li), B. Zhu, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), Y. Chen, [S. Liu](https://faculty.ecnu.edu.cn/_s8/lsq/main.psp), [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong) (*Equal Contributions) <br>
 [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) (CCF-B Journal, JCR Q1, IF 9.1)<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span><br>
-<span class="paper-keywords">LLM-based Agents · Persona Consistency · Human-in-the-Loop Evaluation · AI for Education</span>
+<span class="paper-keywords">LLM-based Agents · Persona Consistency · Human-in-the-Loop Evaluation · AI for Education</span><br>
+[📃 Paper](https://doi.org/10.1016/j.patcog.2026.115581)
+[📑 Preprint (SOEI)](https://arxiv.org/abs/2410.15701)
 </div>
 </div>
 

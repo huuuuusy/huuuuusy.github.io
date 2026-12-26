@@ -1106,16 +1106,40 @@ HLE:
     }
 
 EduEval:
-  source: "Accepted to Pattern Recognition (PR-D-26-01627R5, acceptance email 2026-12-18); not yet online; BibTeX from the CV entry with note To appear; 2027 is the expected volume year, check once online; abstract left empty until the published version is public (the arXiv SOEI preprint is an earlier version with a different title)"
-  abstract: ""
-  contributions: []
+  source: "DOI 10.1016/j.patcog.2026.115581 (Crossref 2026-12-26: article 115581, title and eight authors match; no volume yet, neighbouring articles are in vol. 186, May 2027, so the year stays 2027; recheck once a volume is assigned); abstract and contributions from the final clean manuscript, not yet compared with the publisher page; arXiv:2410.15701 (SOEI) is the preprint of this paper under its earlier title, merged into this entry 2026-12-26"
+  abstract: >-
+    As large language models (LLMs) increasingly operate as interactive agents, a central challenge
+    is whether they can sustain interpretable and stable behaviors over long-horizon interactions.
+    In role-playing scenarios, this challenge is fundamentally reflected in persona consistency:
+    persona traits should be validated through observable multi-turn behaviors rather than static
+    specifications. However, existing agent evaluation remains largely reliant on static tasks,
+    highly artificial settings, or outcome-oriented objectives, offering limited insight into how
+    role-constrained behaviors evolve over time. To address this gap, we propose EduEval, an
+    evaluation framework that leverages teacher-student instructional interaction as a structured,
+    role-defined, and temporally continuous environment for multi-turn assessment. EduEval employs
+    persona-fine-tuned virtual students to generate instructional interaction data and decouples
+    evaluation into two complementary dimensions: single-turn student authenticity and multi-turn
+    persona stability. Under this evaluation framework, we construct a dataset comprising 12,232
+    large-scale single-turn instructional samples and 1,288 multi-turn teacher-student dialogue
+    turns collected through human-in-the-loop interaction. Experimental results show that persona
+    fine-tuning raises average single-turn authenticity from 36.76% to 72.51%, substantially
+    enhancing learner-like responses, while achieving an average multi-turn position-sensitive
+    identifiability score of 0.762, compared with a random-ranking level of 0.60. Overall, EduEval
+    advances agent evaluation from static capability testing toward dynamic behavioral assessment,
+    highlighting the value of structured interaction environments for understanding, diagnosing, and
+    optimizing multi-turn agent behaviors.
+  contributions:
+    - "Proposes EduEval, an evaluation framework that treats persona consistency as a dynamic behavioral property emerging from multi-turn interaction."
+    - "Instantiates it with human-in-the-loop instructional interaction: 12,232 single-turn samples and 1,288 multi-turn teacher-student dialogue turns for evaluating student authenticity and persona stability."
+    - "Shows that fine-tuning raises average single-turn authenticity from 36.76% to 72.51%, and that virtual students reach an average position-sensitive identifiability score of 0.762 against a random-ranking level of 0.60, with substantial differences across personas."
   bibtex: |-
     @article{ma2027edueval,
       title   = {{EduEval}: An Evaluation Framework for Modeling and Validating Persona-Consistent Virtual Students},
       author  = {Ma, Yiping and Hu, Shiyu and Li, Xuchen and Zhu, Buyuan and Wang, Yipei and Chen, Yuqing and Liu, Shiqing and Cheong, Kang Hao},
       journal = {Pattern Recognition},
+      pages   = {115581},
       year    = {2027},
-      note    = {To appear}
+      doi     = {10.1016/j.patcog.2026.115581}
     }
 
 PAGE:
@@ -1739,44 +1763,6 @@ FIOVA:
       archivePrefix = {arXiv},
       primaryClass  = {cs.CV},
       url           = {https://arxiv.org/abs/2410.15270}
-    }
-
-SOEI:
-  source: "arXiv:2410.15701 (v2, 2025-05-22; arXiv metadata); abstract from arXiv:2410.15701; BibTeX follows arXiv's own export for the latest version (v2, checked 2026-10-21)"
-  abstract: >-
-    Recent advances in large language models (LLMs) have enabled intelligent tutoring systems, yet
-    the development of LLM-based Virtual Student Agents (LVSAs) remains underexplored. Such agents
-    are essential for teacher-facing applications, where simulating diverse learner traits can
-    support adaptive instruction and pedagogical skill development. However, current methods lack
-    principled personality modeling, scalable evaluation of behavioral consistency, and empirical
-    validation in interactive teaching settings. We propose the SOEI framework, a structured
-    pipeline comprising Scene, Object, Evaluation, and Interaction, for constructing and evaluating
-    personality-aligned LVSAs in classroom scenarios. Leveraging Chinese language instruction as a
-    cognitively and emotionally rich testbed, we generate five LVSAs based on Big Five traits
-    through LoRA fine-tuning and expert-informed prompt design. Their behavioral realism and
-    personality coherence are assessed using a hybrid human & GPT-4 evaluation and a
-    multi-dimensional annotation protocol. Through controlled experiments with real pre-service
-    teachers, we demonstrate that LVSAs can elicit adaptive teaching strategies and maintain
-    trait-consistent behavior across multi-turn dialogues. Our results provide: (1) an educationally
-    and psychologically grounded generation pipeline for LLM-based student agents; (2) a hybrid,
-    scalable evaluation framework for behavioral realism; and (3) empirical insights into the
-    pedagogical utility of LVSAs in shaping instructional adaptation. By embedding LVSAs into both
-    generative modeling and human-in-the-loop teaching, SOEI bridges AI for Education (AI4Edu) and
-    Education for AI (Edu4AI), positioning classroom interaction as a rigorous testbed for
-    controllability, personality alignment, and human-likeness in large language models.
-  contributions:
-    - "Proposes SOEI, a structured Scene, Object, Evaluation and Interaction pipeline for constructing and evaluating personality-aligned LLM-based virtual student agents (LVSAs) in classroom scenarios."
-    - "Builds five LVSAs based on Big Five traits for Chinese language instruction via LoRA fine-tuning and expert-informed prompts, assessed with hybrid human and GPT-4 evaluation."
-    - "Shows in controlled experiments with real pre-service teachers that LVSAs elicit adaptive teaching strategies and keep trait-consistent behavior across multi-turn dialogues."
-  bibtex: |-
-    @misc{ma2025llms,
-      title         = {When {LLMs} Learn to be Students: The {SOEI} Framework for Modeling and Evaluating Virtual Student Agents in Educational Interaction},
-      author        = {Ma, Yiping and Hu, Shiyu and Li, Xuchen and Wang, Yipei and Chen, Yuqing and Liu, Shiqing and Cheong, Kang Hao},
-      year          = {2025},
-      eprint        = {2410.15701},
-      archivePrefix = {arXiv},
-      primaryClass  = {cs.CV},
-      url           = {https://arxiv.org/abs/2410.15701}
     }
 
 EduVerse:

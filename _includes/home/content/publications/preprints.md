@@ -27,19 +27,6 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/SOEI.webp' title="View the complete SOEI figure"><img src='/images/SOEI.webp' alt="SOEI framework: scenario, object, and evaluation stages, followed by dialogues between pre-service teachers and five virtual students with different personalities" width="100%"></a></div></div>
-<div class='paper-box-text' markdown="1">
-
-<span class='anchor' id='SOEI'></span>
-
-**When LLMs Learn to be Students: The SOEI Framework for Modeling and Evaluating Virtual Student Agents in Educational Interaction**<br>
-Y. Ma\*, ***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li](https://github.com/Xuchen-Li), [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), Y. Chen, [S. Liu](https://faculty.ecnu.edu.cn/_s8/lsq/main.psp), [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong)  (*Equal Contributions) <br>
-<span class="paper-keywords">Virtual Student Agents · Personality-Grounded Learner Modeling · Interaction-Centered Evaluation<span class="mentee-mark" title="Mentee-led work I guided">&#x25C7;</span></span><br>
-[📃 Paper](https://arxiv.org/abs/2410.15701)
-[📑 PDF](https://arxiv.org/pdf/2410.15701)
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/EduVerse.webp' title="View the complete EduVerse figure"><img src='/images/EduVerse.webp' alt="EduVerse framework: a user-defined classroom, agent modeling with cognition, interaction, and evolution layers, and three experiments" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
