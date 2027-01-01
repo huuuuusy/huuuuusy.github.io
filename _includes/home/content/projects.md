@@ -2,10 +2,7 @@
 
 ## Research Platforms
 
-<p class="platform-statistics-note">
-  <span>Data snapshot</span>
-  <span class="platform-statistics-note__copy">Platform usage figures below are reported as of July 2026.</span>
-</p>
+<p class="platform-statistics-note">Usage figures as of July 2026.</p>
 
 <div class="project-grid">
 <article class="project-card" markdown="1">
@@ -14,12 +11,10 @@
 
 <span class="project-card__meta">2019.11 – Present</span>
 
-<p class="project-lead-stat"><strong>1.66M+</strong><span>visits</span></p>
-
 <p>Evaluation infrastructure for the <a href="#GIT">Global Instance Tracking</a> and <a href="#MGIT">Multi-modal Global Instance Tracking</a> studies published at TPAMI 2023 and NeurIPS 2023. The platform supports dataset access, tracker registration, standardized submission, and reproducible evaluation.</p>
 
-<div class="project-metrics">
-  <span>1.9K+ users</span><span>720+ trackers</span><span>960+ submissions</span>
+<div class="project-metrics project-metrics--usage">
+  <span><strong>1.66M+</strong> visits</span><span><strong>1.9K+</strong> users</span><span><strong>720+</strong> trackers</span><span><strong>960+</strong> submissions</span>
 </div>
 
 <a href="http://videocube.aitestunion.com">Visit platform →</a>
@@ -32,12 +27,10 @@
 
 <span class="project-card__meta">2021.07 – Present</span>
 
-<p class="project-lead-stat"><strong>267K+</strong><span>visits</span></p>
-
 <p>A task-space evaluation platform for the <a href="#SOTVerse">SOTVerse</a> and <a href="#VLTVerse">VLTVerse</a> research program, including the study published in IJCV 2024. It provides structured evaluation across tracking scenarios, target categories, and linguistic specifications.</p>
 
-<div class="project-metrics">
-  <span>Task-space evaluation</span>
+<div class="project-metrics project-metrics--usage">
+  <span><strong>267K+</strong> visits</span>
 </div>
 
 <a href="http://metaverse.aitestunion.com">Visit platform →</a>
@@ -50,12 +43,10 @@
 
 <span class="project-card__meta">2022.05 – Present</span>
 
-<p class="project-lead-stat"><strong>541K+</strong><span>visits</span></p>
-
 <p>Benchmark and evaluation infrastructure for real-world drone tracking research, including the <a href="#BioDrone">BioDrone</a> study published in IJCV 2024. It supports dataset access, standardized benchmarking, and comparative evaluation.</p>
 
-<div class="project-metrics">
-  <span>Real-world UAV tracking</span>
+<div class="project-metrics project-metrics--usage">
+  <span><strong>541K+</strong> visits</span>
 </div>
 
 <a href="http://biodrone.aitestunion.com/">Visit platform →</a>
@@ -68,12 +59,10 @@
 
 <span class="project-card__meta">2020.07 – Present</span>
 
-<p class="project-lead-stat"><strong>7.56M+</strong><span>visits</span></p>
-
 <p>Long-term maintenance of the large-scale evaluation platform supporting the GOT-10k research published in TPAMI 2021. It provides benchmark access, tracker registration, result submission, and evaluation services.</p>
 
-<div class="project-metrics">
-  <span>11K+ users</span><span>32.7K+ trackers</span><span>406K+ submissions</span>
+<div class="project-metrics project-metrics--usage">
+  <span><strong>7.56M+</strong> visits</span><span><strong>11K+</strong> users</span><span><strong>32.7K+</strong> trackers</span><span><strong>406K+</strong> submissions</span>
 </div>
 
 <a href="http://got-10k.aitestunion.com/">Visit platform →</a>

@@ -117,9 +117,8 @@
     display: block;
     grid-column: 2;
     grid-row: 1;
-    color: var(--home-blue);
+    color: var(--home-ink-muted);
     font-size: var(--home-fs-meta);
-    font-weight: 500;
     font-variant-numeric: tabular-nums;
     line-height: 1.45;
     white-space: nowrap;
@@ -283,7 +282,7 @@
     grid-template-columns: minmax(0, 1fr);
     gap: var(--home-space-5);
     align-items: start;
-    margin: 0 0 var(--home-space-6);
+    margin: var(--home-space-5) 0 var(--home-space-6);
 }
 
 .research-figure--history {
@@ -415,6 +414,10 @@
     p:last-child {
         margin-bottom: 0;
     }
+}
+
+.home-section--research > p {
+    max-width: 720px;
 }
 
 .research-path {
@@ -779,12 +782,6 @@
     margin: 0 0 var(--home-space-4);
     color: var(--home-ink-muted);
     font-size: var(--home-fs-meta);
-
-    > span:first-child {
-        margin-right: 6px;
-        color: var(--home-blue);
-        font-weight: 600;
-    }
 }
 
 .project-grid {
@@ -830,7 +827,8 @@
         line-height: 1.6;
     }
 
-    > p:last-child:not(:first-child) {
+    /* The closing link sits on the card's bottom edge. */
+    > p:last-child:has(> a:only-child) {
         margin-top: auto;
         padding-top: var(--home-space-2);
 
@@ -855,38 +853,55 @@
 .project-card__meta {
     display: block;
     margin: 2px 0 6px;
-    color: var(--home-blue);
+    color: var(--home-ink-muted);
     font-size: var(--home-fs-meta);
-    font-weight: 500;
     font-variant-numeric: tabular-nums;
     line-height: 1.45;
 }
 
 .project-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 17px;
     margin: var(--home-space-2) 0 0;
+    overflow: hidden;
     color: var(--home-ink-soft);
     font-size: var(--home-fs-meta);
     font-variant-numeric: tabular-nums;
     line-height: 1.6;
 
-    /* Items never split; separators trail the item so a wrapped line never
-       begins with "/". */
+    /* Items never split. Each dot hangs in the gap before its item, so the one
+       that would start a line falls outside the box and is clipped. */
     span {
+        position: relative;
         white-space: nowrap;
-    }
 
-    span:not(:last-child):after {
-        padding: 0 8px;
-        color: var(--home-rule-strong);
-        content: "/ ";
-        white-space: normal;
+        &:before {
+            position: absolute;
+            left: -10.5px;
+            color: var(--home-ink-muted);
+            content: "·";
+        }
+    }
+}
+
+/* Platform usage: quiet figures on one line, the number a shade darker. */
+.project-metrics--usage {
+    color: var(--home-ink-muted);
+
+    strong {
+        color: var(--home-ink-strong);
+        font-weight: 500;
     }
 }
 
 .project-grid--funded .project-card__meta {
     margin-bottom: 0;
-    color: var(--home-ink-soft);
-    font-weight: 400;
+}
+
+/* Dates take their own line in every funded card. */
+.project-grid--funded .project-metrics span:last-child {
+    flex-basis: 100%;
 }
 
 .project-grid--funded .project-metrics {
@@ -922,7 +937,6 @@
             margin: 0;
             padding: 3px 0 3px 64px;
             color: var(--home-ink);
-            text-indent: -64px;
         }
     }
 
@@ -932,13 +946,13 @@
 }
 
 .honor-kind {
-    display: inline-block;
-    width: 56px;
-    margin-right: 8px;
+    float: left;
+    width: 64px;
+    margin-left: -64px;
     color: var(--home-ink-muted);
     font-size: var(--home-fs-meta);
     font-weight: 500;
-    text-indent: 0;
+    line-height: calc(var(--home-fs-body) * 1.6);
 }
 
 .honor-kind--award {
@@ -1011,7 +1025,7 @@
             float: left;
             clear: both;
             width: 184px;
-            margin: var(--home-space-7) 0 0;
+            margin: var(--home-space-5) 0 0;
             color: var(--home-blue);
             font-size: var(--home-fs-body);
             line-height: var(--home-lh-body);
@@ -1028,7 +1042,7 @@
 
         > h2 + p,
         > h2 + ul {
-            margin-top: var(--home-space-7);
+            margin-top: var(--home-space-5);
         }
 
         > h1 + h2 + p,
@@ -1064,7 +1078,7 @@
     }
 }
 
-.homepage-footer {
+.page__content .homepage-footer {
     margin: 0;
     padding: var(--home-space-3) 0 var(--home-space-8);
     color: var(--home-ink-muted);
@@ -1159,31 +1173,6 @@
 .crossing__more[open] .crossing__more-close {
     display: inline;
 }
-
-/* Platform usage: the visit count is the figure a reader looks for first. */
-.home-section .project-lead-stat {
-    display: flex;
-    align-items: baseline;
-    gap: 6px;
-    margin: var(--home-space-2) 0 var(--home-space-3);
-
-    strong {
-        color: var(--home-blue);
-        font-family: var(--home-font-serif);
-        font-size: 30px;
-        font-variant-numeric: lining-nums tabular-nums;
-        font-weight: 500;
-        letter-spacing: -.01em;
-        line-height: 1;
-    }
-
-    span {
-        color: var(--home-ink-muted);
-        font-size: var(--home-fs-meta);
-    }
-}
-
-
 
 /* Service: one entry per event, venue and place on the first line, title below. */
 .home-section--activities > p.activity-entry {

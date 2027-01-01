@@ -2,6 +2,8 @@
 {% include home/section.html id="about-me" modifier="intro" title="About" content=intro_content %}
 
 {% capture news_content %}{% include home/content/news.md %}{% endcapture %}
+{% comment %} A non-breaking hyphen keeps "CCF-A" on one line. {% endcomment %}
+{% assign news_content = news_content | replace: "CCF-", "CCF&#8209;" %}
 {% include home/section.html id="news" modifier="news" title="News" content=news_content %}
 
 {% capture research_content %}{% include home/content/research.md %}{% endcapture %}

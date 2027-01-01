@@ -33,6 +33,13 @@
     transform: none;
 }
 
+/* The base theme sets its own face on sidebar text; use the page's. */
+.home-main .sidebar {
+    h2, h3, p, li {
+        font-family: var(--home-font);
+    }
+}
+
 .home-main .author__avatar {
     display: block;
     width: auto;
@@ -89,7 +96,7 @@
     border: 0;
     background: transparent;
     box-shadow: none;
-    font-size: 13.5px;
+    font-size: 13px;
     list-style: none;
 
     &:before,
