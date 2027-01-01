@@ -51,7 +51,7 @@
     <p class="crossing__kicker">Sustained interaction</p>
     <h3>Over Time</h3>
     <p class="crossing__question">As time passes, does what the system carries forward still hold?</p>
-    <p>In long and streaming video, and in the multimodal models that now process it, a target can leave the view and return, a description given at the start can go stale, and similar objects can pull identity away. I define tasks that expose these failures and build models that keep what still holds, update what has changed, and leave open what cannot yet be told. <a href="#GIT">GIT</a> asks a tracker to find the same target again after it leaves a long video and returns, and <a href="#MGIT">MGIT</a> adds language descriptions at several levels of detail.</p>
+    <p>In long and streaming video, and in the multimodal models that now process it, a target can leave the view and return, a description given at the start can go stale, and similar objects can pull identity away. I define tasks that expose these failures and build models that keep what still holds, update what has changed, and leave open what cannot yet be told. <a href="#GIT">GIT</a> asks a tracker to find the same target again after it leaves a long video and returns, and <a href="#ATCTrack">ATCTrack</a> shows that cues taken from the first frame and its description drift away as the target changes, and keeps them in step with its current state.</p>
     <div class="crossing__papers"><a class="paper-chip" href="#GIT" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>GIT</a><a class="paper-chip" href="#MGIT" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>MGIT</a><a class="paper-chip" href="#ATCTrack" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>ATCTrack</a><a class="paper-chip paper-chip--preprint" href="#SOI-V2" title="Paper · Preprint"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>SOI</a><a class="paper-chip paper-chip--preprint" href="#Streaming-Video-Survey" title="Survey or perspective · Preprint"><span class="chip-icon chip-icon--survey" aria-hidden="true"></span>Streaming survey</a><a class="paper-chip" href="#EARL" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>EARL</a><details class="crossing__more"><summary><span class="crossing__more-open">+17 more</span><span class="crossing__more-close">Show fewer</span></summary><a class="paper-chip" href="#RGRL" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>RGRL</a><a class="paper-chip" href="#CausalStep" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>CausalStep</a><a class="paper-chip" href="#VideoOPDPP" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>Video-OPD++</a><a class="paper-chip" href="#ViEBench" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>ViEBench</a><a class="paper-chip" href="#NarrLV" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>NarrLV</a><a class="paper-chip" href="#MemVLT" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>MemVLT</a><a class="paper-chip" href="#CSTrack" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>CSTrack</a><a class="paper-chip" href="#ICASSP25" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>CTVLT</a><a class="paper-chip paper-chip--preprint" href="#VLT-MI" title="Paper · Preprint"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>VLT-MI</a><a class="paper-chip" href="#VLT-CJE" title="Survey or perspective"><span class="chip-icon chip-icon--survey" aria-hidden="true"></span>VLT survey</a><a class="paper-chip" href="#COAL" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>COAL</a><a class="paper-chip" href="#TBDQ" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>TBDQ</a><a class="paper-chip paper-chip--preprint" href="#PI-MOT" title="Paper · Preprint"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>PI-MOT</a><a class="paper-chip" href="#DASTrack" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>DASTrack</a><a class="paper-chip" href="#SMEPTrack" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>SMEPTrack</a><a class="paper-chip" href="#TNSE26" title="Survey or perspective"><span class="chip-icon chip-icon--survey" aria-hidden="true"></span>Video intelligence</a><a class="paper-chip" href="#CSAI23" title="Paper"><span class="chip-icon chip-icon--paper" aria-hidden="true"></span>SOI2023</a></details></div>
   </div>
 </article>
@@ -92,7 +92,7 @@
 
 ### Task definition: from local tracking to global instance tracking
 
-<p>Visual object tracking gave a concrete task for studying dynamic visual ability. <a href="#GIT">Global Instance Tracking (GIT)</a> removes the assumption of continuous motion and asks a system to find the same target across a long video, while <a href="#MGIT">Multi-modal GIT (MGIT)</a> adds hierarchical semantics and spatiotemporal-causal relations.</p>
+<p>Tracking usually assumed that a target moves continuously. Dropping that assumption in <a href="#GIT">Global Instance Tracking (GIT)</a> changed the question from where the target moves next to whether it is still the same target.</p>
 
 </div>
 </article>
@@ -102,7 +102,7 @@
 
 ### Evaluation space: from fixed benchmarks to conditions
 
-<p>Benchmarks usually test a tracker under one fixed mix of conditions. <a href="http://videocube.aitestunion.com/">VideoCube</a> organizes long videos through narrative structure, <a href="#SOTVerse">SOTVerse</a> turns challenge factors into a user-defined task space built on the 3E framework (environment, evaluation, executor), and <a href="#BioDrone">BioDrone</a> examines perception under physical disturbance.</p>
+<p>Benchmarks usually test a tracker under one fixed mix of conditions. Describing a task by its environment, evaluation, and executor, as in <a href="#SOTVerse">SOTVerse</a>, made it possible to ask which conditions make a tracker fail.</p>
 
 </div>
 </article>
@@ -112,7 +112,7 @@
 
 ### Human-machine comparison: people as the reference
 
-<p>Building on the idea of a <a href="#VTT">visual Turing test</a>, I placed people and trackers on the same dynamic visual tasks (<a href="#VTT-DVA">human–machine dynamic vision</a>) to see where conventional metrics hide the difference between them.</p>
+<p>Comparing machines only with one another cannot show how far they are from people. Following the idea of a <a href="#VTT">visual Turing test</a>, I put both on <a href="#VTT-DVA">the same dynamic visual tasks</a>.</p>
 
 </div>
 </article>
