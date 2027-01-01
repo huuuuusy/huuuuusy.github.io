@@ -1,5 +1,7 @@
 <div class="news-timeline" markdown="1">
 
+**2026.12** One paper ([FIOVA](#FIOVA)) has been accepted by the [IEEE Transactions on Pattern Analysis and Machine Intelligence](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34) (TPAMI, CCF-A Journal, JCR Q1, IF 20.4).
+
 **2026.12** One paper ([PAGE](#PAGE)) has been accepted by the [IEEE Transactions on Network Science and Engineering](https://www.comsoc.org/publications/journals/ieee-transactions-network-science-and-engineering) (TNSE, JCR Q1, IF 7.3).
 
 **2026.12** One paper ([EduEval](#EduEval)) has been accepted by [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition) (PR, CCF-B Journal, JCR Q1, IF 9.1).
@@ -88,7 +90,7 @@
 
 **2025.05** One review paper ([ALP](#CEAI-adaptive)) has been accepted by [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence) (C&E:AI, JCR Q1, IF 23.4).
 
-**2025.05** Our new work [FIOVA](#FIOVA) is now online! We introduce a multi-annotator benchmark for human-aligned video captioning, supporting semantic diversity and cognitive-aware evaluation. Check out the [project page](https://huuuuusy.github.io/fiova/) and [arXiv paper](https://arxiv.org/pdf/2410.15270) for more details.
+**2025.05** Our new work [FIOVA](#FIOVA) is now online! We introduce a multi-annotator benchmark for human-aligned video captioning, supporting semantic diversity and cognitive-aware evaluation. Check out the [project page](https://huuuuusy.github.io/fiova/) for more details.
 
 **2025.05** Our updated work [SOEI](#SOEI) is now available! Building upon our previous framework, this version introduces interactive multi-turn simulation to model open-ended educational dialogues with cognitively plausible virtual students. We further validate the framework's effectiveness through behavioral analysis, personality recognition, and teacher-student reflection. Read more in the [arXiv paper](https://arxiv.org/pdf/2410.15701).
 

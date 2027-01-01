@@ -23,6 +23,21 @@
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2027</div><a href='/images/FIOVA.webp' title="View the complete FIOVA figure"><img class="paper-thumb" src='/images/FIOVA.webp' alt="FIOVA in three steps: five people describe each of 3,002 medium- to long-duration videos, vision-language models respond, and models are compared with people" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span class='anchor' id='FIOVA'></span>
+
+**Beyond Single-Reference: Toward Cognitively Grounded Group-Consensus Evaluation of LVLMs in Video Captioning**<br>
+***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li\*](https://github.com/Xuchen-Li), [X. Li](https://github.com/XuzhaoLi), J. Zhang, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), H. Ling, X.-C. Yin, [X. Zhao](https://www.xinzhaoai.com/), [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong) (*Equal Contributions)<br>
+[IEEE Transactions on Pattern Analysis and Machine Intelligence](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34) (CCF-A Journal, JCR Q1, IF 20.4)<br>
+<span class="paper-keywords">Large Vision-Language Models · Video Understanding · Cognitive Alignment</span><br>
+[📑 PDF](https://huuuuusy.github.io/files/FIOVA.pdf)
+[🌐 Project](https://huuuuusy.github.io/fiova/)
+[💾 Dataset](https://huggingface.co/datasets/huuuuusy/FIOVA)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV 2024</div><a href='/images/SOTVerse.webp' title="View the complete SOTVerse figure"><img src='/images/SOTVerse.webp' alt="SOTVerse defines a tracking task by its environment, evaluation, and executor, covering short-term, long-term, and global instance tracking" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 

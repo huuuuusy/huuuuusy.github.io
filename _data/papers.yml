@@ -1728,41 +1728,39 @@ Streaming-Video-Survey:
     }
 
 FIOVA:
-  source: "arXiv:2410.15270 (v2, 2025-05-19; arXiv metadata); abstract from arXiv:2410.15270; BibTeX follows arXiv's own export for the latest version (v2, checked 2026-10-21)"
+  source: "IEEE TPAMI, accepted 2026-12-31; not yet online, so no DOI and BibTeX marked To appear (2027 is the expected volume year; recheck once online); abstract and contributions from the accepted manuscript"
   abstract: >-
-    Despite rapid progress in large vision-language models (LVLMs), existing video caption
-    benchmarks remain limited in evaluating their alignment with human understanding. Most rely on a
-    single annotation per video and lexical similarity-based metrics, failing to capture the
-    variability in human perception and the cognitive importance of events. These limitations hinder
-    accurate diagnosis of model capabilities in producing coherent, complete, and human-aligned
-    descriptions. To address this, we introduce FIOVA (Five-In-One Video Annotations), a
-    human-centric benchmark tailored for evaluation. It comprises 3,002 real-world videos (about
-    33.6s each), each annotated independently by five annotators. This design enables modeling of
-    semantic diversity and inter-subjective agreement, offering a richer foundation for measuring
-    human-machine alignment. We further propose FIOVA-DQ, an event-level evaluation metric that
-    incorporates cognitive weights derived from annotator consensus, providing fine-grained
-    assessment of event relevance and semantic coverage. Leveraging FIOVA, we conduct a
-    comprehensive evaluation of nine representative LVLMs and introduce a complexity-aware analysis
-    framework based on inter-annotator variation (CV). This reveals consistency gaps across
-    difficulty levels and identifies structural issues such as event under-description and template
-    convergence. Our results highlight FIOVA's diagnostic value for understanding LVLM behavior
-    under varying complexity, setting a new standard for cognitively aligned evaluation in
-    long-video captioning. The benchmark, annotations, metric, and model outputs are publicly
-    released to support future evaluation-driven research in video understanding. More detailed
-    information can be found at https://huuuuusy.github.io/fiova/.
+    Evaluating large vision-language models (LVLMs) for open-ended video captioning in medium- to
+    long-duration videos remains challenging because people naturally differ in what they attend to,
+    how they segment events, and how they describe them. Conventional reference-based evaluation
+    captures this cognitive diversity only partially: although several benchmarks provide multiple
+    descriptions, they rarely model variation and shared content as distinct evaluation objects. We
+    therefore propose a cognitively grounded group-consensus evaluation paradigm that derives the
+    evaluation standard from a group of annotators rather than from a single annotator's
+    description. Under this paradigm, we construct FIOVA (Five-In-One Video Annotations), comprising
+    3,002 medium- to long-duration videos with five independent human annotations per video. A
+    Unified Consensus Groundtruth (UCG) process distills these annotations into a stable,
+    interpretable consensus reference that summarizes shared semantic content and supports
+    reproducible evaluation. The five original annotations retain the diversity of human
+    descriptions. Building on this foundation, we develop FIOVA-DQ, an event-weighted metric
+    incorporating human-derived event importance for fine-grained alignment between LVLM outputs and
+    shared human consensus. We evaluate twelve representative LVLMs. Across the six full-benchmark
+    baselines, we observe a complexity compression pattern: as operationalized human complexity
+    increases, human descriptions become more diverse, while cross-model rank dispersion decreases
+    overall. Overall, FIOVA provides a reproducible and interpretable framework for human-aligned
+    video captioning evaluation. The dataset and benchmark results are publicly available at
+    https://huuuuusy.github.io/fiova/.
   contributions:
-    - "Introduces FIOVA, a benchmark of 3,002 real-world videos (about 33.6s each), each annotated independently by five annotators to capture semantic diversity and inter-subjective agreement."
-    - "Proposes FIOVA-DQ, an event-level evaluation metric with cognitive weights derived from annotator consensus for fine-grained assessment of event relevance and semantic coverage."
-    - "Evaluates nine representative LVLMs with a complexity-aware analysis based on inter-annotator variation, revealing consistency gaps and issues such as event under-description and template convergence."
+    - "Establishes a cognitively grounded group-consensus paradigm and builds FIOVA, 3,002 videos (33.5s on average) with five independent human descriptions each, plus a Unified Consensus Groundtruth that distills what they share."
+    - "Develops FIOVA-DQ, which weights event-level support and coverage by human-derived importance, and a batch evaluation protocol that relates disagreement among human annotations to cross-model rank dispersion."
+    - "Finds a complexity compression pattern across the six full-benchmark baselines: as human descriptions become more diverse, cross-model rank dispersion decreases overall."
   bibtex: |-
-    @misc{hu2025fiova,
-      title         = {{FIOVA}: A Multi-Annotator Benchmark for Human-Aligned Video Captioning},
-      author        = {Hu, Shiyu and Li, Xuchen and Li, Xuzhao and Zhang, Jing and Wang, Yipei and Zhao, Xin and Cheong, Kang Hao},
-      year          = {2025},
-      eprint        = {2410.15270},
-      archivePrefix = {arXiv},
-      primaryClass  = {cs.CV},
-      url           = {https://arxiv.org/abs/2410.15270}
+    @article{hu2027fiova,
+      title   = {Beyond Single-Reference: Toward Cognitively Grounded Group-Consensus Evaluation of {LVLMs} in Video Captioning},
+      author  = {Hu, Shiyu and Li, Xuchen and Li, Xuzhao and Zhang, Jing and Wang, Yipei and Ling, Haibin and Yin, Xu-Cheng and Zhao, Xin and Cheong, Kang Hao},
+      journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+      year    = {2027},
+      note    = {To appear}
     }
 
 EduVerse:

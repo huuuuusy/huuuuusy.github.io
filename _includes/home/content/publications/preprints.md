@@ -13,20 +13,6 @@
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/FIOVA.webp' title="View the complete FIOVA figure"><img src='/images/FIOVA.webp' alt="FIOVA in three steps: five people describe each of 3,002 long videos, vision-language models respond, and models are compared with people" width="100%"></a></div></div>
-<div class='paper-box-text' markdown="1">
-
-<span class='anchor' id='FIOVA'></span>
-
-**FIOVA: A Multi-Annotator Benchmark for Human-Aligned Video Captioning**<br>
-***<font color=DarkRed>Shiyu Hu</font>***\*, [X. Li\*](https://github.com/Xuchen-Li), [X. Li](https://github.com/XuzhaoLi), J. Zhang, [Y. Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=nMe_kLAAAAAJ), [X. Zhao](https://www.xinzhaoai.com/), [KH Cheong](https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong) (*Equal Contributions)<br>
-<span class="paper-keywords">Human Reference Distribution · Multi-Annotator Video Captioning · LVLM Evaluation</span><br>
-[📃 Paper](https://arxiv.org/abs/2410.15270)
-[📑 PDF](https://arxiv.org/pdf/2410.15270)
-[🌐 Project](https://huuuuusy.github.io/fiova/)
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge-preprint">Preprint</div><a href='/images/EduVerse.webp' title="View the complete EduVerse figure"><img src='/images/EduVerse.webp' alt="EduVerse framework: a user-defined classroom, agent modeling with cognition, interaction, and evolution layers, and three experiments" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
